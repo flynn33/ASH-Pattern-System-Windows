@@ -23,3 +23,5 @@ The intended deployment floor is Windows 10 1809 and Windows 11. A Windows 11 x6
 Historical records under `completion-evidence/` remain history. Generated packages and build outputs are no longer tracked or used as current release inputs.
 
 Copyright (c) 2026 James Daley, Raven Forge Software. Licensed under the [Apache License, Version 2.0](LICENSE). Outside contributions are not accepted; see [CONTRIBUTING.md](CONTRIBUTING.md).
+
+You must give credit to James Daley, Raven Forge Software, for the ASH Pattern System for Windows. Keep that credit with every copy or product that uses this work. Keep the LICENSE and NOTICE files, keep the copyright lines in the source, and state the changes you make.
