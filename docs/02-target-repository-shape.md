@@ -51,7 +51,7 @@ Contains repository-level Windows Edition documentation: purpose, design philoso
 
 ### `specs/`
 
-Contains APS semantic contract material bundled with this repository for implementation reference. These files describe the behavior the Windows implementation must preserve.
+These historical specification copies describe an earlier baseline. For the current codewords, schemas and test vectors use the [pinned APS authority](../windows/CANONICAL-DEFERENCE.md).
 
 ### `windows/build/`
 
@@ -75,7 +75,7 @@ Contains Windows architecture and build/run documentation.
 
 ### `completion-evidence/`
 
-Contains audit and release-readiness evidence for the current Windows product state.
+Any retained reports describe their original source revision. See [acceptance gates](../windows/conformance/acceptance-judgment.md) for current requirements.
 
 ## Exclusions From This Repository Shape
 

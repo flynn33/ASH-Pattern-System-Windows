@@ -1,8 +1,12 @@
 # ASH Pattern System Windows SDK
 
-This product provides nine APS semantic modules as a native C++20 static library, `ash-core.lib`, plus caller-owned bounded support diagnostics. SDK version `1.0.0-rc.1` targets separate x64 and ARM64 Release assets.
+The Windows SDK provides nine APS semantic modules in a native C++20 static library, `ash-core.lib`, plus caller-owned support diagnostics. **SDK 2.0.0-dev.1 is unreleased source.** No x64 or ARM64 packages or physical qualification are available for this version.
 
-The adopted binding is canonical APS `1.0.0-rc.3` at `50d7e5ab88932a4a967ffc2c83bd18fae45b73c8`, with engineering policy `0.7.0` and a separate realization-profile catalog `0.7.2`. This corrected immutable authority resolves the historical rc.1 diagnostic-notes and containment-breach contradictions. Release acceptance must be established by the exact released `qualification.json`, bound to its clean source and asset bytes. Historical totals are not current release evidence; any mandatory core failure still blocks publication.
+## Migrating from 1.0
+
+The doubly even `[9,4,4]` code has 16 masks. Eight change in 2.0. XOR now preserves `b7` and can flip `b8`. For example, `APS-CW-09` changes from `100110010` to `100110001`. See [Integration](Integration) before loading records. Version the masks and rebuild derived data while retaining the original observations.
+
+The [semantic authority](https://github.com/flynn33/ASH-Pattern-System/blob/2587931f761f08049f43dbc004faf7b747d1976d/specs/core/codeword-set.pseudo.md) is APS `2.0.0-dev.1` at `2587931f761f08049f43dbc004faf7b747d1976d`. Use the 2.0 data, schemas and test corpus together. Copied specifications and handoffs record older baselines. Engineering policy `0.7.0` and the separate realization-profile catalog `0.7.2` retain their original bindings. [Conformance and Release Status](Conformance-and-Release-Status) lists the gates a release candidate must pass.
 
 Native diagnostic records carry structured facts and recomputed semantic identities. Typed containment/halt projections preserve complete causal evidence and local UTC entry/adoption time; independent imported histories are retained for separate audit export. Debug-only source contains the actual rich support collector, while public Release libraries contain minimal essential collection.
 

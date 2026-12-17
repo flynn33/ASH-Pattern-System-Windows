@@ -8,4 +8,4 @@ Public records gained context/identity fields, structured diagnostic details/occ
 
 Unsigned prerelease status and debug path metadata are disclosed. Core conformance failures block publication and cannot become hardware caveats.
 
-SDK product `1.0.0-rc.1` remains distinct from the adopted canonical APS `1.0.0-rc.3` binding. Engineering policy remains `0.7.0`; the adopted realization-profile catalog is `0.7.2`, with the native `rfd.aps.windows.b1c05f1` baseline profile retained. Release acceptance must be established by the exact released `qualification.json`, bound to its clean source and asset bytes. See [Conformance and Release Status](Conformance-and-Release-Status).
+Windows SDK `2.0.0-dev.1` adopts APS `2.0.0-dev.1`. Its codeword, fallback and canonical diagnostic versions are `2.0`. Engineering policy `0.7.0`, the realization-profile catalog `0.7.2` and the native `rfd.aps.windows.b1c05f1` baseline keep independent identities. No package qualifies this development version. See [Conformance and Release Status](Conformance-and-Release-Status).

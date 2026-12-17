@@ -213,7 +213,7 @@ std::string Diagnostics::semantic_identity(const DiagnosticEnvelope& d) const {
 
 bool Diagnostics::validate_envelope(const DiagnosticEnvelope& d) const noexcept {
     try {
-        if (d.schema_version != "1.0" || d.sequence_number == 0 || d.sequence_number > static_cast<std::uint64_t>((std::numeric_limits<std::int64_t>::max)()) || d.chain_root_reference.expired() ||
+        if (d.schema_version != kDiagnosticSchemaVersion || d.sequence_number == 0 || d.sequence_number > static_cast<std::uint64_t>((std::numeric_limits<std::int64_t>::max)()) || d.chain_root_reference.expired() ||
             !identity_shape(d.diagnostic_id) || !identity_shape(d.chain_root_diagnostic_id) ||
             (!d.parent_diagnostic_id.empty() && !identity_shape(d.parent_diagnostic_id))) return false;
         if (semantic_identity(d) != d.diagnostic_id) return false;
@@ -328,7 +328,8 @@ std::string safety_transport(std::string data, const DiagnosticEnvelope& action,
     std::string output = "{\"data\":" + std::move(data);
     output += ",\"id\":"; string_json(output, action.diagnostic_id);
     output += ",\"product_version\":"; string_json(output, version);
-    output += ",\"schema_version\":\"1.0\"}";
+    output += ",\"schema_version\":"; string_json(output, action.schema_version);
+    output += '}';
     return output;
 }
 }

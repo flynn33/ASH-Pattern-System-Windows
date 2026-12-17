@@ -6,6 +6,30 @@
     },
     {
       "classification": "GOVERNANCE",
+      "path": ".github/FUNDING.yaml"
+    },
+    {
+      "classification": "GOVERNANCE",
+      "path": ".github/FUNDING.yml"
+    },
+    {
+      "classification": "GOVERNANCE",
+      "path": ".github/ISSUE_TEMPLATE/bug_report.md"
+    },
+    {
+      "classification": "GOVERNANCE",
+      "path": ".github/ISSUE_TEMPLATE/config.yml"
+    },
+    {
+      "classification": "GOVERNANCE",
+      "path": ".github/ISSUE_TEMPLATE/feature_request.md"
+    },
+    {
+      "classification": "GOVERNANCE",
+      "path": ".github/PULL_REQUEST_TEMPLATE.md"
+    },
+    {
+      "classification": "GOVERNANCE",
       "path": ".github/rulesets/main-release-platform-protection.md"
     },
     {
@@ -46,39 +70,11 @@
     },
     {
       "classification": "GOVERNANCE",
+      "path": ".github/scripts/test_gate_workflow_activation.py"
+    },
+    {
+      "classification": "GOVERNANCE",
       "path": ".github/scripts/wiki_maintenance_check.py"
-    },
-    {
-      "classification": "GOVERNANCE",
-      "path": ".github/workflows/alignment-agent.yml"
-    },
-    {
-      "classification": "GOVERNANCE",
-      "path": ".github/workflows/canonical-semantic-integrity-agent.yml"
-    },
-    {
-      "classification": "GOVERNANCE",
-      "path": ".github/workflows/docs-maintenance-agent.yml"
-    },
-    {
-      "classification": "GOVERNANCE",
-      "path": ".github/workflows/downstream-conformance-agent.yml"
-    },
-    {
-      "classification": "GOVERNANCE",
-      "path": ".github/workflows/gate-integrity.yml"
-    },
-    {
-      "classification": "GOVERNANCE",
-      "path": ".github/workflows/math-integrity-agent.yml"
-    },
-    {
-      "classification": "GOVERNANCE",
-      "path": ".github/workflows/no-ai-attribution.yml"
-    },
-    {
-      "classification": "GOVERNANCE",
-      "path": ".github/workflows/wiki-maintenance-agent.yml"
     },
     {
       "classification": "INFORMATIVE",
@@ -110,7 +106,7 @@
     },
     {
       "classification": "INFORMATIVE",
-      "path": "LICENSE.md"
+      "path": "LICENSE"
     },
     {
       "classification": "INFORMATIVE",
@@ -119,6 +115,10 @@
     {
       "classification": "INFORMATIVE",
       "path": "NORMATIVE-ARTIFACT-INDEX.md"
+    },
+    {
+      "classification": "INFORMATIVE",
+      "path": "NOTICE"
     },
     {
       "classification": "INFORMATIVE",
@@ -158,231 +158,135 @@
     },
     {
       "classification": "NORMATIVE",
-      "path": "canonical-data/1.0/codewords.json"
+      "path": "canonical-data/2.0/codewords.json"
     },
     {
       "classification": "NORMATIVE",
-      "path": "canonical-data/1.0/fallback-policy-definitions.json"
+      "path": "canonical-data/2.0/fallback-policy-definitions.json"
     },
     {
       "classification": "NORMATIVE",
-      "path": "canonical-data/1.0/mathematical-properties.json"
+      "path": "canonical-data/2.0/mathematical-properties.json"
     },
     {
       "classification": "NORMATIVE",
-      "path": "canonical-data/1.0/normative-artifact-index.json"
+      "path": "canonical-data/2.0/normative-artifact-index.json"
     },
     {
       "classification": "NORMATIVE",
-      "path": "canonical-data/1.0/orbits.json"
+      "path": "canonical-data/2.0/orbits.json"
     },
     {
       "classification": "NORMATIVE",
-      "path": "canonical-data/1.0/realms.json"
+      "path": "canonical-data/2.0/realms.json"
     },
     {
       "classification": "NORMATIVE",
-      "path": "canonical-data/1.0/rule-registry.json"
+      "path": "canonical-data/2.0/rule-registry.json"
     },
     {
       "classification": "NORMATIVE",
-      "path": "canonical-data/1.0/transitions.json"
-    },
-    {
-      "classification": "HISTORICAL",
-      "path": "completion-evidence/audit-iterations.md"
-    },
-    {
-      "classification": "HISTORICAL",
-      "path": "completion-evidence/baseline-audit.md"
-    },
-    {
-      "classification": "HISTORICAL",
-      "path": "completion-evidence/conformance-report.md"
-    },
-    {
-      "classification": "HISTORICAL",
-      "path": "completion-evidence/final-acceptance-report.md"
-    },
-    {
-      "classification": "HISTORICAL",
-      "path": "completion-evidence/governance/gate-integrity-hardening-request.md"
-    },
-    {
-      "classification": "HISTORICAL",
-      "path": "completion-evidence/governance/local-verification.md"
-    },
-    {
-      "classification": "HISTORICAL",
-      "path": "completion-evidence/governance/owner-server-side-steps.md"
-    },
-    {
-      "classification": "HISTORICAL",
-      "path": "completion-evidence/governance/pinned-actions.md"
-    },
-    {
-      "classification": "HISTORICAL",
-      "path": "completion-evidence/governance/server-ruleset-evidence-2026-06-21.md"
-    },
-    {
-      "classification": "HISTORICAL",
-      "path": "completion-evidence/initial-traceability-matrix.md"
-    },
-    {
-      "classification": "HISTORICAL",
-      "path": "completion-evidence/owner-server-side-override.md"
-    },
-    {
-      "classification": "HISTORICAL",
-      "path": "completion-evidence/protected-surface-baseline.json"
-    },
-    {
-      "classification": "HISTORICAL",
-      "path": "completion-evidence/release-readiness-report.md"
-    },
-    {
-      "classification": "HISTORICAL",
-      "path": "completion-evidence/repository-inventory.json"
-    },
-    {
-      "classification": "HISTORICAL",
-      "path": "completion-evidence/reproducibility-report.md"
-    },
-    {
-      "classification": "HISTORICAL",
-      "path": "completion-evidence/schema-validation-report.md"
-    },
-    {
-      "classification": "HISTORICAL",
-      "path": "completion-evidence/security-review.md"
-    },
-    {
-      "classification": "HISTORICAL",
-      "path": "completion-evidence/symbol-inventory.json"
+      "path": "canonical-data/2.0/transitions.json"
     },
     {
       "classification": "HISTORICAL",
       "path": "completion-evidence/traceability-matrix.md"
     },
     {
-      "classification": "HISTORICAL",
-      "path": "completion-evidence/unresolved-language-inventory.md"
+      "classification": "CONFORMANCE",
+      "path": "conformance/2.0/README.md"
     },
     {
       "classification": "CONFORMANCE",
-      "path": "conformance/1.0/README.md"
+      "path": "conformance/2.0/SHA256SUMS"
     },
     {
       "classification": "CONFORMANCE",
-      "path": "conformance/1.0/SHA256SUMS"
+      "path": "conformance/2.0/invalid/invalid-state-signature.json"
     },
     {
       "classification": "CONFORMANCE",
-      "path": "conformance/1.0/invalid/invalid-state-signature.json"
+      "path": "conformance/2.0/invalid/manifest.json"
     },
     {
       "classification": "CONFORMANCE",
-      "path": "conformance/1.0/invalid/manifest.json"
+      "path": "conformance/2.0/invalid/undeclared-rule-id.json"
     },
     {
       "classification": "CONFORMANCE",
-      "path": "conformance/1.0/invalid/undeclared-rule-id.json"
+      "path": "conformance/2.0/manifest.json"
     },
     {
       "classification": "CONFORMANCE",
-      "path": "conformance/1.0/manifest.json"
+      "path": "conformance/2.0/reachability-proof.json"
     },
     {
       "classification": "CONFORMANCE",
-      "path": "conformance/1.0/reachability-proof.json"
+      "path": "conformance/2.0/vectors/averaging.jsonl"
     },
     {
       "classification": "CONFORMANCE",
-      "path": "conformance/1.0/vectors/averaging.jsonl"
+      "path": "conformance/2.0/vectors/axioms.jsonl"
     },
     {
       "classification": "CONFORMANCE",
-      "path": "conformance/1.0/vectors/axioms.jsonl"
+      "path": "conformance/2.0/vectors/codewords.jsonl"
     },
     {
       "classification": "CONFORMANCE",
-      "path": "conformance/1.0/vectors/codewords.jsonl"
+      "path": "conformance/2.0/vectors/containment.jsonl"
     },
     {
       "classification": "CONFORMANCE",
-      "path": "conformance/1.0/vectors/containment.jsonl"
+      "path": "conformance/2.0/vectors/diagnostic-chains.jsonl"
     },
     {
       "classification": "CONFORMANCE",
-      "path": "conformance/1.0/vectors/diagnostics.jsonl"
+      "path": "conformance/2.0/vectors/diagnostics.jsonl"
     },
     {
       "classification": "CONFORMANCE",
-      "path": "conformance/1.0/vectors/fallback.jsonl"
+      "path": "conformance/2.0/vectors/fallback.jsonl"
     },
     {
       "classification": "CONFORMANCE",
-      "path": "conformance/1.0/vectors/generation-plans.jsonl"
+      "path": "conformance/2.0/vectors/generation-plans.jsonl"
     },
     {
       "classification": "CONFORMANCE",
-      "path": "conformance/1.0/vectors/materialization-boundary.jsonl"
+      "path": "conformance/2.0/vectors/materialization-boundary.jsonl"
     },
     {
       "classification": "CONFORMANCE",
-      "path": "conformance/1.0/vectors/reachability.jsonl"
+      "path": "conformance/2.0/vectors/reachability.jsonl"
     },
     {
       "classification": "CONFORMANCE",
-      "path": "conformance/1.0/vectors/realm-identities.jsonl"
+      "path": "conformance/2.0/vectors/realm-identities.jsonl"
     },
     {
       "classification": "CONFORMANCE",
-      "path": "conformance/1.0/vectors/recovery.jsonl"
+      "path": "conformance/2.0/vectors/recovery.jsonl"
     },
     {
       "classification": "CONFORMANCE",
-      "path": "conformance/1.0/vectors/safe-halt.jsonl"
+      "path": "conformance/2.0/vectors/safe-halt.jsonl"
     },
     {
       "classification": "CONFORMANCE",
-      "path": "conformance/1.0/vectors/state-assessments.jsonl"
+      "path": "conformance/2.0/vectors/state-assessments.jsonl"
     },
     {
       "classification": "CONFORMANCE",
-      "path": "conformance/1.0/vectors/states.jsonl"
+      "path": "conformance/2.0/vectors/states.jsonl"
     },
     {
       "classification": "CONFORMANCE",
-      "path": "conformance/1.0/vectors/topology.jsonl"
+      "path": "conformance/2.0/vectors/topology.jsonl"
     },
     {
       "classification": "CONFORMANCE",
-      "path": "conformance/1.0/vectors/transformations.jsonl"
-    },
-    {
-      "classification": "CONFORMANCE",
-      "path": "conformance/acceptance-judgment.md"
-    },
-    {
-      "classification": "CONFORMANCE",
-      "path": "conformance/deviation-log.md"
-    },
-    {
-      "classification": "CONFORMANCE",
-      "path": "conformance/diagnostics-conformance.md"
-    },
-    {
-      "classification": "CONFORMANCE",
-      "path": "conformance/materialization-boundary.md"
-    },
-    {
-      "classification": "CONFORMANCE",
-      "path": "conformance/module-mapping.md"
-    },
-    {
-      "classification": "CONFORMANCE",
-      "path": "conformance/verification-report.md"
+      "path": "conformance/2.0/vectors/transformations.jsonl"
     },
     {
       "classification": "INFORMATIVE",
@@ -406,11 +310,63 @@
     },
     {
       "classification": "INFORMATIVE",
+      "path": "examples/invalid/codeword-legacy.json"
+    },
+    {
+      "classification": "INFORMATIVE",
+      "path": "examples/invalid/codeword-set-duplicate.json"
+    },
+    {
+      "classification": "INFORMATIVE",
+      "path": "examples/invalid/diagnostic-empty-notes.json"
+    },
+    {
+      "classification": "INFORMATIVE",
+      "path": "examples/invalid/diagnostic-missing-details.json"
+    },
+    {
+      "classification": "INFORMATIVE",
       "path": "examples/invalid/manifest.json"
     },
     {
       "classification": "INFORMATIVE",
+      "path": "examples/invalid/transition-entry-id.json"
+    },
+    {
+      "classification": "INFORMATIVE",
       "path": "examples/valid/ash-state-minimal.json"
+    },
+    {
+      "classification": "INFORMATIVE",
+      "path": "examples/valid/codeword-set.json"
+    },
+    {
+      "classification": "INFORMATIVE",
+      "path": "examples/valid/codeword.json"
+    },
+    {
+      "classification": "INFORMATIVE",
+      "path": "examples/valid/containment-record.json"
+    },
+    {
+      "classification": "INFORMATIVE",
+      "path": "examples/valid/diagnostic-child.json"
+    },
+    {
+      "classification": "INFORMATIVE",
+      "path": "examples/valid/diagnostic-occurrence.json"
+    },
+    {
+      "classification": "INFORMATIVE",
+      "path": "examples/valid/diagnostic-root.json"
+    },
+    {
+      "classification": "INFORMATIVE",
+      "path": "examples/valid/safe-halt-record.json"
+    },
+    {
+      "classification": "INFORMATIVE",
+      "path": "examples/valid/transition-entry.json"
     },
     {
       "classification": "GOVERNANCE",
@@ -430,11 +386,23 @@
     },
     {
       "classification": "GOVERNANCE",
+      "path": "governance/math-change-notes/2026-10-11-diagnostic-containment-consistency.md"
+    },
+    {
+      "classification": "GOVERNANCE",
+      "path": "governance/math-change-notes/2026-12-15-model-coordinate-alignment.md"
+    },
+    {
+      "classification": "GOVERNANCE",
       "path": "governance/math-change-notes/README.md"
     },
     {
       "classification": "GOVERNANCE",
       "path": "governance/repository-governance.md"
+    },
+    {
+      "classification": "GOVERNANCE",
+      "path": "governance/workflow-activation.json"
     },
     {
       "classification": "TEMPLATE",
@@ -462,139 +430,139 @@
     },
     {
       "classification": "NORMATIVE",
-      "path": "schemas/1.0/artifact-description.schema.json"
+      "path": "schemas/2.0/artifact-description.schema.json"
     },
     {
       "classification": "NORMATIVE",
-      "path": "schemas/1.0/ash-state.schema.json"
+      "path": "schemas/2.0/ash-state.schema.json"
     },
     {
       "classification": "NORMATIVE",
-      "path": "schemas/1.0/axiom-diagnostic.schema.json"
+      "path": "schemas/2.0/axiom-diagnostic.schema.json"
     },
     {
       "classification": "NORMATIVE",
-      "path": "schemas/1.0/axiom-evaluation-profile.schema.json"
+      "path": "schemas/2.0/axiom-evaluation-profile.schema.json"
     },
     {
       "classification": "NORMATIVE",
-      "path": "schemas/1.0/axiom-subject.schema.json"
+      "path": "schemas/2.0/axiom-subject.schema.json"
     },
     {
       "classification": "NORMATIVE",
-      "path": "schemas/1.0/branch-state-assignment-profile.schema.json"
+      "path": "schemas/2.0/branch-state-assignment-profile.schema.json"
     },
     {
       "classification": "NORMATIVE",
-      "path": "schemas/1.0/codeword-set.schema.json"
+      "path": "schemas/2.0/codeword-set.schema.json"
     },
     {
       "classification": "NORMATIVE",
-      "path": "schemas/1.0/codeword.schema.json"
+      "path": "schemas/2.0/codeword.schema.json"
     },
     {
       "classification": "NORMATIVE",
-      "path": "schemas/1.0/conformance-manifest.schema.json"
+      "path": "schemas/2.0/conformance-manifest.schema.json"
     },
     {
       "classification": "NORMATIVE",
-      "path": "schemas/1.0/conformance-vector.schema.json"
+      "path": "schemas/2.0/conformance-vector.schema.json"
     },
     {
       "classification": "NORMATIVE",
-      "path": "schemas/1.0/containment-record.schema.json"
+      "path": "schemas/2.0/containment-record.schema.json"
     },
     {
       "classification": "NORMATIVE",
-      "path": "schemas/1.0/diagnostic-envelope.schema.json"
+      "path": "schemas/2.0/diagnostic-envelope.schema.json"
     },
     {
       "classification": "NORMATIVE",
-      "path": "schemas/1.0/emission-result.schema.json"
+      "path": "schemas/2.0/emission-result.schema.json"
     },
     {
       "classification": "NORMATIVE",
-      "path": "schemas/1.0/fallback-policy-definition.schema.json"
+      "path": "schemas/2.0/fallback-policy-definition.schema.json"
     },
     {
       "classification": "NORMATIVE",
-      "path": "schemas/1.0/fallback-policy-instance.schema.json"
+      "path": "schemas/2.0/fallback-policy-instance.schema.json"
     },
     {
       "classification": "NORMATIVE",
-      "path": "schemas/1.0/generation-plan.schema.json"
+      "path": "schemas/2.0/generation-plan.schema.json"
     },
     {
       "classification": "NORMATIVE",
-      "path": "schemas/1.0/generation-request.schema.json"
+      "path": "schemas/2.0/generation-request.schema.json"
     },
     {
       "classification": "NORMATIVE",
-      "path": "schemas/1.0/operational-context.schema.json"
+      "path": "schemas/2.0/operational-context.schema.json"
     },
     {
       "classification": "NORMATIVE",
-      "path": "schemas/1.0/orbit-record.schema.json"
+      "path": "schemas/2.0/orbit-record.schema.json"
     },
     {
       "classification": "NORMATIVE",
-      "path": "schemas/1.0/product-manifest.schema.json"
+      "path": "schemas/2.0/product-manifest.schema.json"
     },
     {
       "classification": "NORMATIVE",
-      "path": "schemas/1.0/reachability-result.schema.json"
+      "path": "schemas/2.0/reachability-result.schema.json"
     },
     {
       "classification": "NORMATIVE",
-      "path": "schemas/1.0/realm-identity.schema.json"
+      "path": "schemas/2.0/realm-identity.schema.json"
     },
     {
       "classification": "NORMATIVE",
-      "path": "schemas/1.0/recovery-result.schema.json"
+      "path": "schemas/2.0/recovery-result.schema.json"
     },
     {
       "classification": "NORMATIVE",
-      "path": "schemas/1.0/release-evidence.schema.json"
+      "path": "schemas/2.0/release-evidence.schema.json"
     },
     {
       "classification": "NORMATIVE",
-      "path": "schemas/1.0/role-assignment.schema.json"
+      "path": "schemas/2.0/role-assignment.schema.json"
     },
     {
       "classification": "NORMATIVE",
-      "path": "schemas/1.0/rule-registry.schema.json"
+      "path": "schemas/2.0/rule-registry.schema.json"
     },
     {
       "classification": "NORMATIVE",
-      "path": "schemas/1.0/safe-halt-record.schema.json"
+      "path": "schemas/2.0/safe-halt-record.schema.json"
     },
     {
       "classification": "NORMATIVE",
-      "path": "schemas/1.0/state-assessment.schema.json"
+      "path": "schemas/2.0/state-assessment.schema.json"
     },
     {
       "classification": "NORMATIVE",
-      "path": "schemas/1.0/state-input.schema.json"
+      "path": "schemas/2.0/state-input.schema.json"
     },
     {
       "classification": "NORMATIVE",
-      "path": "schemas/1.0/topology-node.schema.json"
+      "path": "schemas/2.0/topology-node.schema.json"
     },
     {
       "classification": "NORMATIVE",
-      "path": "schemas/1.0/topology-request.schema.json"
+      "path": "schemas/2.0/topology-request.schema.json"
     },
     {
       "classification": "NORMATIVE",
-      "path": "schemas/1.0/topology-result.schema.json"
+      "path": "schemas/2.0/topology-result.schema.json"
     },
     {
       "classification": "NORMATIVE",
-      "path": "schemas/1.0/transition-entry.schema.json"
+      "path": "schemas/2.0/transition-entry.schema.json"
     },
     {
       "classification": "NORMATIVE",
-      "path": "schemas/1.0/transition-result.schema.json"
+      "path": "schemas/2.0/transition-result.schema.json"
     },
     {
       "classification": "NORMATIVE",
@@ -742,6 +710,10 @@
     },
     {
       "classification": "INFORMATIVE",
+      "path": "tools/product/diagnostic_contract.py"
+    },
+    {
+      "classification": "INFORMATIVE",
       "path": "tools/product/generate_canonical_data.py"
     },
     {
@@ -754,7 +726,51 @@
     },
     {
       "classification": "INFORMATIVE",
+      "path": "tools/product/tests/compare_aps_snapshot.py"
+    },
+    {
+      "classification": "INFORMATIVE",
+      "path": "tools/product/tests/reference/ASH-Model-LICENSE"
+    },
+    {
+      "classification": "INFORMATIVE",
+      "path": "tools/product/tests/reference/README.md"
+    },
+    {
+      "classification": "INFORMATIVE",
+      "path": "tools/product/tests/reference/ash-model-codewords.csv"
+    },
+    {
+      "classification": "INFORMATIVE",
+      "path": "tools/product/tests/reference/ash-state-reference.csv"
+    },
+    {
+      "classification": "INFORMATIVE",
+      "path": "tools/product/tests/reference/branch-topology.json"
+    },
+    {
+      "classification": "INFORMATIVE",
+      "path": "tools/product/tests/reference/locked-files.sha256.json"
+    },
+    {
+      "classification": "INFORMATIVE",
+      "path": "tools/product/tests/reference/semantic-records.sha256.json"
+    },
+    {
+      "classification": "INFORMATIVE",
       "path": "tools/product/tests/test_aps_product.py"
+    },
+    {
+      "classification": "INFORMATIVE",
+      "path": "tools/product/tests/test_ash_alignment.py"
+    },
+    {
+      "classification": "INFORMATIVE",
+      "path": "tools/product/tests/test_diagnostic_containment.py"
+    },
+    {
+      "classification": "INFORMATIVE",
+      "path": "tools/product/tests/test_registry_transport.py"
     },
     {
       "classification": "INFORMATIVE",
@@ -833,5 +849,5 @@
       "path": "wiki/_Sidebar.md"
     }
   ],
-  "version": "1.0"
+  "version": "2.0"
 }

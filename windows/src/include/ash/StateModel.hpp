@@ -42,7 +42,7 @@
 #include <utility>
 
 #include "DiagnosticEnvelope.hpp"
-#include "State.hpp"
+#include "Codeword.hpp"
 
 namespace ash {
 
@@ -94,10 +94,12 @@ struct FallbackCandidate {
     bool escalate_on_validation_failure{false};
 };
 
+inline constexpr std::string_view kFallbackRegistryVersion = "2.0";
+
 struct FallbackPolicyInstance {
     std::string instance_id;
     std::string policy_id;
-    std::string registry_version{"1.0"};
+    std::string registry_version{kFallbackRegistryVersion};
     bool available{true};
     std::vector<FallbackCandidate> candidates;
 };
@@ -108,7 +110,7 @@ struct OperationalContext {
     std::vector<Bit9State> allowed_stable_states;
     std::optional<Bit9State> preferred_state;
     FallbackPolicyInstance fallback_policy_instance;
-    std::string codeword_registry_version{"1.0"};
+    std::string codeword_registry_version{kCodewordRegistryVersion};
     bool propagation_risk_policy_defined{false};
     bool propagation_risk_permits_mutation{false};
     bool containment_policy_defined{false};

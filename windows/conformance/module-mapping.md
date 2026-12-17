@@ -2,7 +2,7 @@
 
 This document maps the nine APS semantic modules to their Windows C++ source files and test coverage. The Windows edition implements these modules for supported native Windows desktop targets.
 
-Current authority is APS `1.0.0-rc.3` at `50d7e5ab88932a4a967ffc2c83bd18fae45b73c8`; SDK product remains `1.0.0-rc.1`. [Canonical deference](../CANONICAL-DEFERENCE.md) records the separate immutable policy/profile bindings. Implemented status below identifies source coverage, not final release qualification. Release acceptance must be established by the exact released `qualification.json`, bound to its clean source and asset bytes.
+Current authority is APS `2.0.0-dev.1` at `2587931f761f08049f43dbc004faf7b747d1976d`; SDK `2.0.0-dev.1` is unreleased. [Canonical deference](../CANONICAL-DEFERENCE.md) records the separate immutable policy/profile bindings. Implemented status below identifies source coverage, not final release qualification. Release acceptance must be established by the exact released `qualification.json`, bound to its clean source and asset bytes.
 
 ## Mapping Table
 
@@ -23,7 +23,7 @@ Current authority is APS `1.0.0-rc.3` at `50d7e5ab88932a4a967ffc2c83bd18fae45b73
 | Purpose | File |
 |---|---|
 | 9-bit state type, canonical integer encoding, signatures, realm IDs | `windows/src/include/ash/State.hpp` |
-| Canonical 16-codeword set and generators | `windows/src/include/ash/Codeword.hpp`, `windows/src/Codeword.cpp` |
+| Canonical 16-codeword set, generators and versioned mask conversion | `windows/src/include/ash/Codeword.hpp`, `windows/src/Codeword.cpp` |
 | Diagnostic envelope schema and builder | `windows/src/include/ash/DiagnosticEnvelope.hpp`, `windows/src/DiagnosticEnvelope.cpp` |
 | Rule-ID constants | `windows/src/include/ash/RuleIds.hpp` |
 
@@ -31,7 +31,7 @@ Current authority is APS `1.0.0-rc.3` at `50d7e5ab88932a4a967ffc2c83bd18fae45b73
 
 The Windows core is a native C++ static library. The semantic core remains independent of UI, packaging, signing, and deployment concerns. The planner/emitter boundary is preserved: `GenerationPlanner` returns an inspectable in-memory plan and deterministic hash; `ArtifactEmitter` consumes only that plan plus target configuration and traces each emitted descriptor to a plan element.
 
-The explicit planner takes the seven-field `GenerationRequest` plus separate target/optional-measurement inputs. It retains complete topology, leaf indices, node roles, all five axiom diagnostics, artifact records, warnings and versioned registry metadata. `aps-windows-plan-2` binds all request/evidence fields and replaces earlier incomplete plan hashes. The emitter audits consistency as well as identity before copying all declared descriptor fields; no planner callback or filesystem generator is introduced. Supported native profile/naming/target references and the legacy overload's defaults are documented in [planning integration](../docs/sdk-integration.md#planning-and-descriptor-emission). These plan/artifact record layouts require clean rebuilds.
+The explicit planner takes the seven-field `GenerationRequest` plus separate target/optional-measurement inputs. It retains complete topology, leaf indices, node roles, all five axiom diagnostics, artifact records, warnings and versioned registry metadata. `aps-windows-plan-3` binds the request, evidence, both low-order bits and the codeword registry. The emitter audits consistency as well as identity before copying all declared descriptor fields; no planner callback or filesystem generator is introduced. Supported native profile/naming/target references and the legacy overload's defaults are documented in [planning integration](../docs/sdk-integration.md#planning-and-descriptor-emission). These plan/artifact record layouts require clean rebuilds.
 
 `Diagnostics` validates complete records and recomputes the nine-field semantic identity; its serializers cover inner records, diagnostic transports, typed containment/safe-halt transports and one complete causal-chain array. `RecoveryEngine` owns runtime restrictions and exposes typed safety projections with original/action diagnostics, ordered ancestry, triggers and UTC entry/adoption times. Prevented attempts remain blocked containment evidence; confirmed breach enters frozen terminal halt. Invalid imported graph/action evidence rejects before adoption, and earlier independent histories remain accessible for separate audit exports. Those public record layouts require consumer rebuilds.
 

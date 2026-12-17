@@ -10,8 +10,9 @@ import subprocess
 import tempfile
 import urllib.request
 
-PIN = "50d7e5ab88932a4a967ffc2c83bd18fae45b73c8"
+PIN = "2587931f761f08049f43dbc004faf7b747d1976d"
 REPOSITORY = "flynn33/ASH-Pattern-System"
+CANONICAL_VERSION = "2.0.0-dev.1"
 LOCK = Path(__file__).with_name("canonical-resource-lock.json")
 
 
@@ -64,7 +65,9 @@ def validate_cache(cache: Path) -> dict:
         blob = hashlib.sha1(b"blob " + str(len(data)).encode() + b"\0" + data).hexdigest()
         if blob != item["gitBlob"]:
             raise ValueError(f"Resource Git identity mismatch: {relative}")
-    corpus = json.loads((cache / "conformance/1.0/manifest.json").read_text(encoding="utf-8"))
+    corpus = json.loads((cache / "conformance/2.0/manifest.json").read_text(encoding="utf-8"))
+    if corpus.get("version") != "2.0" or corpus.get("product_version") != CANONICAL_VERSION:
+        raise ValueError("Canonical corpus version does not match the APS 2.0 authority")
     return {"schemaVersion": "1.0", "status": "pass", "kind": "resource-integrity",
             "sourceCommit": PIN, "resourceCount": len(expected), "corpusIdentity": corpus,
             "nativeBehaviorExecuted": False}

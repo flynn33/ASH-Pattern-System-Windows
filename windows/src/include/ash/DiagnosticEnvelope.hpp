@@ -57,6 +57,8 @@
 
 namespace ash {
 
+inline constexpr std::string_view kDiagnosticSchemaVersion = "2.0";
+
 // Canonical diagnostic kind — specs/interfaces/diagnostic-schema.md
 enum class DiagnosticKind {
     STATE_VALIDITY,
@@ -151,7 +153,7 @@ using DiagnosticObject = DiagnosticValue::Object;
 // The canonical inner record plus native ownership links. Serialization uses
 // nullable parent_diagnostic_id and the root ID, never native pointer values.
 struct DiagnosticEnvelope {
-    std::string schema_version{"1.0"};
+    std::string schema_version{kDiagnosticSchemaVersion};
     std::string diagnostic_id;
     std::string parent_diagnostic_id;
     std::string chain_root_diagnostic_id;

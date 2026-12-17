@@ -21,7 +21,7 @@ class QualificationBoundary(unittest.TestCase):
         self.dirty = False
         self.bindings = {"canonical": {"sourceCommit": "3" * 40}, "engineeringPolicy": {"sourceCommit": "4" * 40},
                          "realizationProfiles": {"sourceCommit": "5" * 40, "profiles": []}}
-        self.put(self.repo / "VERSION", b"1.0.0-rc.1\n")
+        self.put(self.repo / "VERSION", b"2.0.0-dev.1\n")
         (self.repo / "windows/tests").mkdir(parents=True)
         qualification.write_json(self.repo / "windows/tests/test-inventory.json", {"tests": ["ash-test-one.exe", "ash-test-two.exe"]})
         self.put(self.build / "generated/tests/CanonicalFixtures.hpp", b"synthetic authority fixtures\n")
@@ -44,7 +44,7 @@ class QualificationBoundary(unittest.TestCase):
                 item = self.put(binary / name, ("synthetic test " + key + name).encode())
                 binaries.append({"name": name, "sha256": qualification.digest(item)})
             metadata = {"sourceCommit": self.commit, "sourceDirty": False, "sourceSnapshot": {}, "platform": target,
-                        "configuration": config, "version": "1.0.0-rc.1", "diagnosticsProfile": "Release" if config == "Release" else "Development",
+                        "configuration": config, "version": "2.0.0-dev.1", "diagnosticsProfile": "Release" if config == "Release" else "Development",
                         "settings": {"runtimeLibrary": "/MT" if config == "Release" else "/MTd", "languageStandard": "C++20",
                                      "wholeProgramOptimization": False, "debugInformationFormat": "/Z7"},
                         "library": {"name": "ash-core.lib", "sha256": qualification.digest(library)},
@@ -267,7 +267,7 @@ class QualificationBoundary(unittest.TestCase):
         authority = self.root / "authority"
         schema_hashes = {}
         for name in ("diagnostic-envelope", "containment-record", "safe-halt-record"):
-            file = self.put(authority / "schemas/1.0" / (name + ".schema.json"), b"synthetic selected schema\n")
+            file = self.put(authority / "schemas/2.0" / (name + ".schema.json"), b"synthetic selected schema\n")
             schema_hashes[name] = qualification.digest(file)
         runners = [self.put(self.root / ("runner-" + config + ".json"), ("synthetic runner " + config).encode()) for config in ("Release", "Debug")]
         report = {"status": "pass", "canonicalCommit": qualification.PIN, "schemaDigests": schema_hashes,

@@ -4,6 +4,9 @@ import hashlib
 import json
 import os
 import sys
+from pathlib import Path
+
+SDK_VERSION = (Path(__file__).resolve().parents[2] / "VERSION").read_text(encoding="utf-8-sig").strip()
 
 def sha256_file(filepath):
     """Calculate SHA256 hash of a file."""
@@ -47,7 +50,7 @@ def generate_sbom(output_dir, sbom_file, checksums):
     
     sbom = {
         "name": "ASH Pattern System Windows",
-        "version": "1.0.0",
+        "version": SDK_VERSION,
         "platform": "x64",
         "type": "SDK",
         "description": "Native C++ semantic core library for APS pattern matching",
@@ -77,7 +80,7 @@ def generate_manifest(output_dir, manifest_file, checksums):
     
     manifest = {
         "name": "ASH Pattern System Windows",
-        "version": "1.0.0",
+        "version": SDK_VERSION,
         "platform": "x64",
         "type": "SDK",
         "description": "Native C++ semantic core library for APS pattern matching",

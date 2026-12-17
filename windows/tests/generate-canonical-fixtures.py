@@ -50,7 +50,7 @@ def diagnostic_row(vector_id, payload, occurrence, expected, child=False, same_i
 
 
 def default_plan_payload(datasets):
-    """Independent golden for the documented native v2 compatibility request.
+    """Independent golden for the documented native v3 compatibility request.
 
     Canonical realm/topology expectations come from the pinned corpus. The
     downstream request, registry IDs, descriptor names and wire ordering are
@@ -85,7 +85,7 @@ def default_plan_payload(datasets):
         identifier = "APS-DIAG-" + hashlib.sha256(compact(semantic).encode()).hexdigest()[:24].upper()
         return compact(dict(semantic, chain_root_diagnostic_id=identifier, diagnostic_id=identifier,
                             occurrence_metadata=None, parent_diagnostic_id=None,
-                            schema_version="1.0", sequence_number=1))
+                            schema_version="2.0", sequence_number=1))
 
     def field(name, value):
         if isinstance(value, bool): value = int(value)
@@ -109,7 +109,7 @@ def default_plan_payload(datasets):
         "Canonical five-axiom diagnosis: INDETERMINATE", notes + [
             "All five canonical predicates are required: a known failure takes precedence over unavailable evidence; no missing measurement is inferred from state."]))
     payload = "".join(field(name, value) for name, value in [
-        ("identity_format", "aps-windows-plan-2"), ("request.project_name", "ash-plan"),
+        ("identity_format", "aps-windows-plan-3"), ("request.project_name", "ash-plan"),
         ("request.seed_state", "000011110"), ("request.transition_sequence.count", 0),
         ("request.topology_depth", 0), ("request.profile_id", "aps-windows-descriptor-1.0"),
         ("request.naming_policy_id", "aps-windows-realm-names-1.0"), ("request.emission_target_kind", "descriptor"),
@@ -120,7 +120,7 @@ def default_plan_payload(datasets):
         ("target_class", "desktop"), ("registry_version", "aps-windows-1.0"), ("runtime_hint", "win32"),
         ("profile_id", "aps-windows-descriptor-1.0"), ("normalized_state", "000011110"), ("transformed_state", "000011110")])
     for prefix in ("source_realm", "destination_realm"):
-        for name in ("state_signature", "realm_index", "realm_id", "orbit_id", "b8"):
+        for name in ("state_signature", "realm_index", "realm_id", "orbit_id", "b7", "b8"):
             payload += field(prefix + "." + name, realm[name])
     payload += field("topology_nodes.count", 1)
     for name in ("path", "node_id", "depth", "generation_ordinal", "global_ordinal"):
@@ -140,10 +140,10 @@ def default_plan_payload(datasets):
         payload += field("artifact.name", description) + field("artifact.summary", description)
         payload += strings("artifact.role_references", [role_id])
     payload += strings("artifact_descriptions", descriptions) + strings("warnings", notes)
-    metadata = {"identity_format": "aps-windows-plan-2", "project_name": "ash-plan", "profile_id": "aps-windows-descriptor-1.0",
+    metadata = {"identity_format": "aps-windows-plan-3", "project_name": "ash-plan", "profile_id": "aps-windows-descriptor-1.0",
                 "profile_registry_version": "aps-windows-profiles-1.0", "naming_policy_id": "aps-windows-realm-names-1.0",
                 "naming_registry_version": "aps-windows-naming-1.0", "emission_target_kind": "descriptor",
-                "target_registry_version": "aps-windows-targets-1.0", "codeword_registry_version": "aps-canonical-codewords-1.0",
+                "target_registry_version": "aps-windows-targets-1.0", "codeword_registry_version": "aps-canonical-codewords-2.0",
                 "topology_registry_version": "aps-canonical-ternary-1.0", "axiom_predicate_version": "aps-canonical-five-axioms-1.0",
                 "registry_version": "aps-windows-1.0", "runtime_hint": "win32", "target_class": "desktop",
                 "axiom_profile_id": "canonical-five-axioms", "axiom_evidence_source": "UNAVAILABLE"}
@@ -161,15 +161,15 @@ def main():
     integrity = validate_cache(args.authority_cache)
     if integrity["status"] != "pass":
         raise ValueError("Authority cache integrity did not pass")
-    corpus = args.authority_cache / "conformance" / "1.0" / "vectors"
+    corpus = args.authority_cache / "conformance" / "2.0" / "vectors"
     datasets = {p.stem: [json.loads(line) for line in p.read_text(encoding="utf-8").splitlines()] for p in sorted(corpus.glob("*.jsonl"))}
     expected_fields = {
-        "states": {"b8", "bits", "orbit_id", "realm_id", "realm_index", "state_signature"},
+        "states": {"b7", "b8", "bits", "orbit_id", "realm_id", "realm_index", "state_signature"},
         "codewords": {"bits", "codeword_id", "is_identity", "ordering_rank", "signature", "weight"},
         "realm-identities": {"realm_id", "realm_index", "state_signature"},
         "reachability": {"reachable_target_count", "reachable_targets", "unreachable_target_count"},
         "topology": {"depth", "leaf_count", "leaves", "nodes", "total_nodes"},
-        "state-assessments": {"assessment_blocked", "codeword_id", "input_status", "state_class"},
+        "state-assessments": {"category", "assessment_blocked", "codeword_id", "input_status", "state_class"},
         "recovery": {"category", "delta"}, "fallback": {"replacement_kind"},
         "containment": {"mode", "restricted_operations_only", "breach_confirmed", "chain_append_count", "diagnostics_frozen", "diagnostics_preserved", "terminal", "transitions_allowed"},
         "safe-halt": {"expected_failure", "terminal", "transitions_allowed", "mode",
@@ -198,9 +198,13 @@ def main():
                     raise ValueError(f"Unmapped diagnostic root/notes/rules in {row['vector_id']}")
             if dataset == "averaging" and any(value.get("denominator") != 16 for value in row["expected_output"].values() if isinstance(value, dict)):
                 raise ValueError(f"Unexpected averaging denominator in {row['vector_id']}")
+    vector_ids = [row["vector_id"] for rows in datasets.values() for row in rows]
+    if len(set(vector_ids)) != len(vector_ids):
+        raise ValueError("Duplicate canonical vector ID")
     output = ["// Pinned canonical vectors and explicit downstream wire golden; not SDK payload.",
               "#pragma once", "#include <cstdint>", "#include <cstddef>", '#include "ash/DiagnosticEnvelope.hpp"', "namespace canonical_fixture {",
-              'inline constexpr const char* source_commit = ' + q(PIN) + ';']
+              'inline constexpr const char* source_commit = ' + q(PIN) + ';',
+              f'inline constexpr std::size_t vector_count = {len(vector_ids)};']
 
     def array(name, declaration, rows):
         output.append(declaration)
@@ -208,14 +212,14 @@ def main():
         output.extend("    {" + row + "}," for row in rows)
         output.append("};")
 
-    array("realms", "struct RealmRow { const char* id; const char* signature; std::uint16_t index; const char* realm; const char* orbit; bool b8; };", [
-        ",".join([q(r["vector_id"]), q(r["expected_output"]["state_signature"]), str(r["expected_output"]["realm_index"]), q(r["expected_output"]["realm_id"]), q(r["expected_output"]["orbit_id"]), str(bool(r["expected_output"]["b8"])).lower()]) for r in datasets["states"]])
+    array("realms", "struct RealmRow { const char* id; const char* signature; std::uint16_t index; const char* realm; const char* orbit; bool b7; bool b8; };", [
+        ",".join([q(r["vector_id"]), q(r["expected_output"]["state_signature"]), str(r["expected_output"]["realm_index"]), q(r["expected_output"]["realm_id"]), q(r["expected_output"]["orbit_id"]), str(bool(r["expected_output"]["b7"])).lower(), str(bool(r["expected_output"]["b8"])).lower()]) for r in datasets["states"]])
     array("realm_identities", "struct RealmIdentityRow { const char* id; const char* signature; std::uint16_t index; const char* realm; };", [
         ",".join([q(r["vector_id"]), q(r["expected_output"]["state_signature"]), str(r["expected_output"]["realm_index"]), q(r["expected_output"]["realm_id"])]) for r in datasets["realm-identities"]])
     array("codewords", "struct CodewordRow { const char* id; const char* codeword_id; const char* signature; std::size_t rank; std::size_t weight; bool identity; };", [
         ",".join([q(r["vector_id"]), q(r["expected_output"]["codeword_id"]), q(r["expected_output"]["signature"]), str(r["expected_output"]["ordering_rank"]), str(r["expected_output"]["weight"]), str(r["expected_output"]["is_identity"]).lower()]) for r in datasets["codewords"]])
-    array("transformations", "struct TransformRow { const char* id; std::uint16_t source; std::uint16_t target; std::size_t codeword; const char* source_realm; const char* target_realm; const char* source_orbit; const char* target_orbit; bool source_b8; bool target_b8; };", [
-        ",".join([q(r["vector_id"]), str(int(r["source_signature"], 2)), str(int(r["target_signature"], 2)), str(int(r["codeword_id"].split("-")[-1])), q(r["source_realm_id"]), q(r["target_realm_id"]), q(r["source_orbit_id"]), q(r["target_orbit_id"]), str(bool(r["source_b8"])).lower(), str(bool(r["target_b8"])).lower()]) for r in datasets["transformations"]])
+    array("transformations", "struct TransformRow { const char* id; std::uint16_t source; std::uint16_t target; std::size_t codeword; const char* source_realm; const char* target_realm; const char* source_orbit; const char* target_orbit; bool source_b7; bool source_b8; bool target_b7; bool target_b8; };", [
+        ",".join([q(r["vector_id"]), str(int(r["source_signature"], 2)), str(int(r["target_signature"], 2)), str(int(r["codeword_id"].split("-")[-1])), q(r["source_realm_id"]), q(r["target_realm_id"]), q(r["source_orbit_id"]), q(r["target_orbit_id"]), str(bool(r["source_b7"])).lower(), str(bool(r["source_b8"])).lower(), str(bool(r["target_b7"])).lower(), str(bool(r["target_b8"])).lower()]) for r in datasets["transformations"]])
     array("reachability", "struct ReachRow { const char* id; std::uint16_t source; std::uint16_t targets[16]; std::size_t reachable_count; std::size_t unreachable_count; };", [
         ",".join([q(r["vector_id"]), str(int(r["input"]["source_signature"], 2)), "{" + ",".join(str(int(t, 2)) for t in r["expected_output"]["reachable_targets"]) + "}", str(r["expected_output"]["reachable_target_count"]), str(r["expected_output"]["unreachable_target_count"])]) for r in datasets["reachability"]])
     nodes = []
@@ -224,8 +228,18 @@ def main():
         for n in r["expected_output"]["nodes"]:
             nodes.append(",".join([q(r["vector_id"]), str(depth), q(n["node_id"]), q(n["path"]), q(n["parent_path"] or ""), str(n["depth"]), str(n["generation_ordinal"]), str(n["global_ordinal"]), str(n["is_leaf"]).lower()]))
     array("topology_nodes", "struct TopologyRow { const char* id; std::size_t request_depth; const char* node_id; const char* path; const char* parent; std::size_t depth; std::size_t ordinal; std::size_t global; bool leaf; };", nodes)
-    array("assessments", "struct AssessmentRow { const char* id; const char* candidate; const char* stable[2]; std::size_t stable_count; bool context_present; bool blocked; const char* state_class; const char* codeword_id; const char* input_status; };", [
-        ",".join([q(r["vector_id"]), q(r["input"]["candidate"]), "{" + ",".join(q(s) for s in (r["input"].get("allowed_stable_states", []) + [""] * 2)[:2]) + "}", str(len(r["input"].get("allowed_stable_states", []))), str("allowed_stable_states" in r["input"]).lower(), str(r["expected_output"].get("assessment_blocked", False)).lower(), q(r["expected_output"].get("state_class", "")), q(r["expected_output"].get("codeword_id", "")), q(r["expected_output"].get("input_status", ""))]) for r in datasets["state-assessments"]])
+    assessments = []
+    for row in datasets["state-assessments"]:
+        source, expected = row["input"], row["expected_output"]
+        stable = source.get("allowed_stable_states", [])
+        if len(stable) > 2:
+            raise ValueError(f"Too many stable states in {row['vector_id']}")
+        assessments.append(",".join([
+            q(row["vector_id"]), q(source["candidate"]), "{" + ",".join(q(s) for s in stable) + "}",
+            str(len(stable)), str("allowed_stable_states" in source).lower(), q(source.get("runtime", "NORMAL")),
+            str(expected.get("assessment_blocked", False)).lower(), q(expected.get("state_class") or ""),
+            q(expected.get("category") or ""), q(expected.get("codeword_id", "")), q(expected.get("input_status", ""))]))
+    array("assessments", "struct AssessmentRow { const char* id; const char* candidate; const char* stable[2]; std::size_t stable_count; bool context_present; const char* runtime; bool blocked; const char* state_class; const char* category; const char* codeword_id; const char* input_status; };", assessments)
     array("recovery", "struct RecoveryRow { const char* id; const char* current; const char* target; const char* state_class; const char* category; const char* delta; };", [
         ",".join(q(v) for v in [r["vector_id"], r["input"].get("current", ""), r["input"].get("target", ""), r["input"].get("state_class", ""), r["expected_output"]["category"], r["expected_output"].get("delta", "")]) for r in datasets["recovery"]])
     array("fallback", "struct FallbackRow { const char* id; const char* policy_id; const char* replacement_kind; };", [
@@ -286,7 +300,7 @@ def main():
         "resourceIntegrity": integrity, "counts": {k: len(v) for k, v in datasets.items()},
         "fixtureSha256": hashlib.sha256(args.output.read_bytes()).hexdigest(),
         "expectedResultSource": "Pinned corpus fields; native implementation is never invoked by generator",
-        "nativePlanGolden": {"identityFormat": "aps-windows-plan-2",
+        "nativePlanGolden": {"identityFormat": "aps-windows-plan-3",
                              "source": "Explicit compatibility request, downstream wire fixture, pinned canonical realm and topology",
                              "payloadSha256": hashlib.sha256(payload.encode()).hexdigest()},
         "expectedFieldInventory": {key: sorted(value) for key, value in expected_fields.items()},

@@ -15,18 +15,40 @@ import canonical_resources as resources
 import sdk_release as sdk
 
 
+class CanonicalBinding(unittest.TestCase):
+    def test_checked_in_tables_and_normative_inventory_match_lock(self):
+        root = REPO / "windows/canonical-data"
+        lock = {entry["path"]: entry for entry in resources.load_lock()["files"]}
+        tables = {path.relative_to(root).as_posix() for path in root.rglob("*.json")}
+        self.assertEqual(tables, {path for path in lock if path.startswith("canonical-data/")})
+        for path in tables:
+            with self.subTest(path=path):
+                self.assertTrue(path.startswith("canonical-data/2.0/"))
+                # Windows worktrees may use CRLF. The lock records the Git blob.
+                raw = (root / path).read_bytes().replace(b"\r\n", b"\n")
+                self.assertEqual(resources.sha256(raw), lock[path]["sha256"])
+        index = sdk.read_json(root / "canonical-data/2.0/normative-artifact-index.json")
+        required = {row["path"] for row in index["artifacts"]
+                    if row["classification"] in {"NORMATIVE", "CONFORMANCE"}}
+        self.assertEqual(required - set(lock), set())
+        self.assertIn("conformance/2.0/manifest.json", lock)
+        self.assertIn("schemas/2.0/codeword.schema.json", lock)
+
+
 class ReferenceIntegrity(unittest.TestCase):
     def setUp(self):
         self.temporary = tempfile.TemporaryDirectory()
         self.root = Path(self.temporary.name)
+        corpus = json.dumps({"version": "2.0", "product_version": resources.CANONICAL_VERSION}).encode()
+        blob = b"blob %d\0" % len(corpus) + corpus
         self.lock = {"repository": resources.REPOSITORY, "sourceCommit": resources.PIN, "files": [
-            {"path": "conformance/1.0/manifest.json", "size": 3, "sha256": resources.sha256(b"{}\n"),
-             "gitBlob": resources.hashlib.sha1(b"blob 3\0{}\n").hexdigest()}]}
+            {"path": "conformance/2.0/manifest.json", "size": len(corpus), "sha256": resources.sha256(corpus),
+             "gitBlob": resources.hashlib.sha1(blob).hexdigest()}]}
         self.lock_path = self.root / "lock.json"
         self.lock_path.write_text(json.dumps(self.lock), encoding="utf-8")
         self.cache = self.root / "cache"
-        (self.cache / "conformance/1.0").mkdir(parents=True)
-        (self.cache / "conformance/1.0/manifest.json").write_bytes(b"{}\n")
+        (self.cache / "conformance/2.0").mkdir(parents=True)
+        (self.cache / "conformance/2.0/manifest.json").write_bytes(corpus)
         manifest = {"sourceCommit": resources.PIN, "resourceLockSha256": resources.sha256(self.lock_path.read_bytes()), "files": self.lock["files"]}
         (self.cache / "authority-resource-manifest.json").write_text(json.dumps(manifest), encoding="utf-8")
         self.mock_lock = patch.object(resources, "LOCK", self.lock_path)
@@ -41,12 +63,17 @@ class ReferenceIntegrity(unittest.TestCase):
             self.assertEqual(resources.validate_cache(self.cache)["status"], "pass")
             self.assertEqual(resources.acquire(self.cache)["resourceCount"], 1)
 
+    def test_wrong_product_version_rejected_even_with_matching_hashes(self):
+        with patch.object(resources, "CANONICAL_VERSION", "1.0.0-rc.3"):
+            with self.assertRaisesRegex(ValueError, "corpus version"):
+                resources.validate_cache(self.cache)
+
     def test_missing_required_resource(self):
-        (self.cache / "conformance/1.0/manifest.json").unlink()
+        (self.cache / "conformance/2.0/manifest.json").unlink()
         with self.assertRaises(ValueError): resources.validate_cache(self.cache)
 
     def test_corrupt_exact_bytes(self):
-        (self.cache / "conformance/1.0/manifest.json").write_bytes(b"{}\r\n")
+        (self.cache / "conformance/2.0/manifest.json").write_bytes(b"{}\r\n")
         with self.assertRaises(ValueError): resources.validate_cache(self.cache)
 
     def test_partial_cache_without_completion_manifest(self):
@@ -70,24 +97,25 @@ class ArchiveIntegrity(unittest.TestCase):
         self.root = Path(self.temporary.name)
         self.stage = self.root / "payload"
         self.stage.mkdir()
-        self.name = "ash-pattern-system-windows-sdk-1.0.0-rc.1-x64-release"
+        self.name = "ash-pattern-system-windows-sdk-2.0.0-rc.1-x64-release"
         for relative in sdk.public_allowlist(REPO, "x64"):
             file = self.stage / relative
             file.parent.mkdir(parents=True, exist_ok=True)
             file.write_bytes(b"synthetic payload fixture\n")
         (self.stage / "include/ash/Version.hpp").write_text(
             sdk.version_contract("x64") +
-            '#pragma once\n#define ASH_SDK_VERSION "1.0.0-rc.1"\n#define ASH_SOURCE_COMMIT "' + "1" * 40 +
+            '#pragma once\n#define ASH_SDK_VERSION "2.0.0-rc.1"\n#define ASH_SOURCE_COMMIT "' + "1" * 40 +
             '"\n#define ASH_SOURCE_DIRTY 0\n#define ASH_DIAGNOSTICS_PROFILE "release"\n',
             encoding="utf-8", newline="\n")
         bindings = sdk.authority_bindings(REPO)
-        sbom = {"schemaVersion": "1.0", "version": "1.0.0-rc.1", "sourceCommit": "1" * 40,
+        sbom = {"schemaVersion": "1.0", "version": "2.0.0-rc.1", "sourceCommit": "1" * 40,
                 "authorityBindings": bindings, "files": sdk.inventory(self.stage)}
         sdk.write_json(self.stage / "SBOM.json", sbom)
-        manifest = {"schemaVersion": "1.0", "version": "1.0.0-rc.1", "sourceCommit": "1" * 40, "sourceDirty": False,
+        manifest = {"schemaVersion": "1.0", "version": "2.0.0-rc.1", "sourceCommit": "1" * 40, "sourceDirty": False,
                     "platform": "x64", "configuration": "Release", "canonicalCommit": resources.PIN,
                     "canonicalVersion": bindings["canonical"]["version"], "authorityBindings": bindings,
                     "diagnosticsProfile": "Release", "libraryTarget": "ash-core", "libraryArtifact": "ash-core.lib",
+                    "semanticRegistryVersion": "aps-windows-1.0", "canonicalDiagnosticSchemaVersion": "2.0",
                     "diagnosticExportSchemaVersion": "1.0", "settings": sdk.RELEASE_SETTINGS,
                     "files": sdk.inventory(self.stage)}
         sdk.write_json(self.stage / "RELEASE-MANIFEST.json", manifest)
@@ -140,7 +168,8 @@ class ArchiveIntegrity(unittest.TestCase):
         original = sdk.read_json(self.stage / "RELEASE-MANIFEST.json")
         for key, value in (("diagnosticsProfile", "Development"), ("schemaVersion", "9.0"),
                            ("libraryTarget", "other"), ("libraryArtifact", "other.lib"),
-                           ("diagnosticExportSchemaVersion", "9.0"), ("sourceDirty", 0),
+                           ("semanticRegistryVersion", "9.0"), ("canonicalDiagnosticSchemaVersion", "1.0"),
+                           ("diagnosticExportSchemaVersion", "2.0"), ("sourceDirty", 0),
                            ("settings", {**sdk.RELEASE_SETTINGS, "runtimeLibrary": "/MD"})):
             with self.subTest(key=key):
                 sdk.write_json(self.stage / "RELEASE-MANIFEST.json", {**original, key: value})
@@ -165,7 +194,7 @@ class ArchiveIntegrity(unittest.TestCase):
 
     def test_rehashed_wrong_canonical_version_is_rejected(self):
         manifest = sdk.read_json(self.stage / "RELEASE-MANIFEST.json")
-        manifest["canonicalVersion"] = "1.0.0-rc.1"
+        manifest["canonicalVersion"] = "1.0.0-rc.3"
         sdk.write_json(self.stage / "RELEASE-MANIFEST.json", manifest)
         self.refresh_integrity()
         with self.assertRaises(ValueError): sdk.inspect_archive(self.archive, REPO)
@@ -176,7 +205,7 @@ class ArchiveIntegrity(unittest.TestCase):
         for changed in (original.replace('ASH_SOURCE_DIRTY 0', 'ASH_SOURCE_DIRTY 1'),
                         original.replace('ASH_DIAGNOSTICS_PROFILE "release"', 'ASH_DIAGNOSTICS_PROFILE "development"'),
                         original.replace("_M_X64", "_M_ARM64"),
-                        original + '#define ASH_SDK_VERSION "2.0.0-rc.1"\n'):
+                        original + '#define ASH_SDK_VERSION "1.0.0-rc.2"\n'):
             header.write_text(changed, encoding="utf-8", newline="\n")
             self.refresh_integrity()
             with self.assertRaises(ValueError): sdk.inspect_archive(self.archive, REPO)
@@ -223,8 +252,8 @@ class PackagingPromotion(unittest.TestCase):
         library.write_bytes(b"synthetic archive fixture")
         header = self.build / "generated/x64-Release/include/ash/Version.hpp"
         header.parent.mkdir(parents=True)
-        header.write_text('#pragma once\n#define ASH_SDK_VERSION "1.0.0-rc.1"\n#define ASH_SOURCE_COMMIT "' + "1" * 40 + '"\n#define ASH_SOURCE_DIRTY 0\n#define ASH_DIAGNOSTICS_PROFILE "release"\n', encoding="utf-8")
-        self.metadata = {"version": "1.0.0-rc.1", "sourceCommit": "1" * 40,
+        header.write_text('#pragma once\n#define ASH_SDK_VERSION "2.0.0-rc.1"\n#define ASH_SOURCE_COMMIT "' + "1" * 40 + '"\n#define ASH_SOURCE_DIRTY 0\n#define ASH_DIAGNOSTICS_PROFILE "release"\n', encoding="utf-8")
+        self.metadata = {"version": "2.0.0-rc.1", "sourceCommit": "1" * 40,
                          "settings": {"runtimeLibrary": "/MT", "languageStandard": "C++20", "wholeProgramOptimization": False, "debugInformationFormat": "/Z7"},
                          "toolchain": {"compiler": "synthetic fixture"}, "library": {"sha256": sdk.digest(library)}}
         gate = self.root / "synthetic-gate.json"
@@ -238,6 +267,12 @@ class PackagingPromotion(unittest.TestCase):
     def tearDown(self):
         for mocked in self.patches: mocked.stop()
         self.temporary.cleanup()
+
+    def test_development_source_is_not_a_release_candidate(self):
+        self.metadata["version"] = "2.0.0-dev.1"
+        with self.assertRaisesRegex(ValueError, "explicit rc version"):
+            sdk.package(self.args)
+        self.assertFalse(self.output.exists())
 
     def test_retry_reuses_exact_archive_and_returns_path(self):
         first = sdk.package(self.args)
@@ -260,7 +295,7 @@ class PackagingPromotion(unittest.TestCase):
 
     def test_other_release_workspace_not_overwritten(self):
         self.output.mkdir()
-        owner = {"version": "2.0.0-rc.1", "sourceCommit": "2" * 40}
+        owner = {"version": "1.0.0-rc.2", "sourceCommit": "2" * 40}
         sdk.write_json(self.output / ".sdk-release-workspace.json", owner)
         with self.assertRaises(ValueError): sdk.package(self.args)
         self.assertEqual(sdk.read_json(self.output / ".sdk-release-workspace.json"), owner)

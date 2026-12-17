@@ -1,6 +1,6 @@
 # Windows SDK architecture
 
-The native product is `ash-core`, producing `ash-core.lib`. SDK `1.0.0-rc.1` uses separate x64 and ARM64 Release assets. Its current canonical binding is APS `1.0.0-rc.3` at `50d7e5ab88932a4a967ffc2c83bd18fae45b73c8`. Engineering policy and realization-profile catalog have separate immutable bindings in [canonical deference](../CANONICAL-DEFERENCE.md). Release acceptance must be established by the exact released `qualification.json`, bound to its clean source and asset bytes.
+The native product is `ash-core`, producing `ash-core.lib`. SDK `2.0.0-dev.1` targets x64 and ARM64 from source. Packaging and physical qualification are pending. Its current canonical binding is APS `2.0.0-dev.1` at `2587931f761f08049f43dbc004faf7b747d1976d`. Engineering policy and realization-profile catalog have separate immutable bindings in [canonical deference](../CANONICAL-DEFERENCE.md). Release acceptance must be established by the exact released `qualification.json`, bound to its clean source and asset bytes.
 
 ## Target and ownership
 
@@ -9,6 +9,10 @@ The intended deployment range is Windows 10 1809+ and Windows 11 on x64/ARM64. T
 The deliverable is a C++20 static library with an authored console consumer example. A GUI, installer, hosted service and accessibility-qualified application UI are outside this SDK scope. The semantic core performs no filesystem materialization: planning returns values and emission returns descriptors. Separate support exports write only to an explicitly supplied destination.
 
 Applications own semantic module instances. `RecoveryEngine` borrows `StateModel` and `TransitionRegistry`, which must outlive it. Mutable semantic objects and public diagnostic fields require caller serialization. A diagnostic leaf owns its parent ancestry; its root is a weak observer. Typed safety projections hold owning const references to their complete chains, extending lifetime without promising immutability against other mutable owners. Public record layout changes require a clean consumer rebuild/relink.
+
+## Codewords and realms
+
+The 16 masks form a doubly even `[9,4,4]` subgroup. In `b0…b8` order, `b7` stays fixed under XOR and eight masks flip `b8`. Both coordinates participate in `RealmIdentity` and plan identity. Store mask registry versions explicitly. See [saved masks and states](sdk-migration.md#saved-masks-and-states) before replaying older data.
 
 ## Module flow
 
@@ -23,7 +27,7 @@ Applications own semantic module instances. `RecoveryEngine` borrows `StateModel
 | Inspectable pure plan and deterministic identity | `GenerationPlanner` |
 | Plan-traceable in-memory descriptors | `ArtifactEmitter` |
 
-`GenerationPlanner` accepts the seven-field `GenerationRequest` and separate `GenerationPlanningInputs` for target provenance and optional axiom measurements. The complete `GenerationPlan` retains normalized/transformed state and realms, every requested structural topology node/leaf and typed role, all five explanatory axiom results, declared artifacts, warnings and registry metadata. Missing/failing measurements remain visible; planning success alone is not an axiom pass. No callable or I/O target is accepted. The length-prefixed `aps-windows-plan-2` identity binds that complete request/evidence/registry payload and changes earlier hashes. [Planning integration](sdk-integration.md#planning-and-descriptor-emission) lists supported references and legacy defaults.
+`GenerationPlanner` accepts the seven-field `GenerationRequest` and separate `GenerationPlanningInputs` for target provenance and optional axiom measurements. The complete `GenerationPlan` retains normalized/transformed state and realms, every requested structural topology node/leaf and typed role, all five explanatory axiom results, declared artifacts, warnings and registry metadata. Missing/failing measurements remain visible; planning success alone is not an axiom pass. No callable or I/O target is accepted. The length-prefixed `aps-windows-plan-3` identity binds that complete request/evidence/registry payload and changes earlier hashes. [Planning integration](sdk-integration.md#planning-and-descriptor-emission) lists supported references and legacy defaults.
 
 `ArtifactEmitter` consumes the stored plan plus target configuration, audits complete evidence and hash through fixed semantic modules, and copies every declared descriptor field with its plan-element reference. It rejects inconsistent plans even after rehashing. There is no planner callback or filesystem write; the application owns later materialization. [Module mapping](../conformance/module-mapping.md) gives source and test paths. Public plan/artifact layout changes require consumer rebuilds.
 

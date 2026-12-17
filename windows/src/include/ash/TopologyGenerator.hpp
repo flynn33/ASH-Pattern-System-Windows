@@ -24,7 +24,7 @@
 //   - MUST NOT allow ordering to depend on platform-specific behavior
 //   - MUST NOT silently skip invalid conditions
 //
-// Implements the APS 1.0 ordered ternary structural topology:
+// Implements the APS 2.0 ordered ternary structural topology:
 // root path R, child tokens C/P/N, and deterministic path-based IDs.
 
 #pragma once

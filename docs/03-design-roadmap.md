@@ -1,5 +1,7 @@
 # Design Roadmap
 
+This roadmap records earlier planning. For the unreleased `2.0.0-dev.1` SDK, use the [current authority](../windows/CANONICAL-DEFERENCE.md), [build instructions](../windows/docs/build-run-instructions.md) and [acceptance gates](../windows/conformance/acceptance-judgment.md).
+
 ## Goal
 
 Complete the Windows edition as a native, testable, releasable implementation of the ASH Pattern System for supported Windows desktop targets.

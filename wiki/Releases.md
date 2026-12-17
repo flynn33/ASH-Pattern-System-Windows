@@ -1,11 +1,11 @@
 # Releases
 
-SDK product version is `1.0.0-rc.1`. The adopted canonical binding is APS `1.0.0-rc.3` at `50d7e5ab88932a4a967ffc2c83bd18fae45b73c8`. Engineering policy remains `0.7.0` at `8dd6e75a06336491b249fac3577db75458db8c13`; the separately adopted profile catalog is `0.7.2` at `82049af6b10d4dc21d24fb9c67f1b93155e4b7e3`. Semantic registry, corpus and support-export versions remain separate.
+SDK product version is `2.0.0-dev.1`. The adopted canonical binding is APS `2.0.0-dev.1` at `2587931f761f08049f43dbc004faf7b747d1976d`. Engineering policy remains `0.7.0` at `8dd6e75a06336491b249fac3577db75458db8c13`; the separately adopted profile catalog is `0.7.2` at `82049af6b10d4dc21d24fb9c67f1b93155e4b7e3`. Semantic registry, corpus and support-export versions remain separate.
 
-The corrected rc.3 authority closes the old diagnostic-notes and containment-breach contradictions; original evidence remains historical. Release acceptance must be established by the exact released `qualification.json`, bound to its clean source and asset bytes. No SDK publication is asserted by this page. When eligible, the versioned [GitHub Release](https://github.com/flynn33/ASH-Pattern-System-Windows/releases) carries exactly:
+**No SDK package has been released for this development version.** Packaging requires a release candidate and physical qualification remains pending. Release acceptance requires the exact `qualification.json` tied to the clean source and asset bytes. The [GitHub release](https://github.com/flynn33/ASH-Pattern-System-Windows/releases) for a qualified candidate must include all six files below, with `<rc-version>` replaced by the candidate version.
 
-- `ash-pattern-system-windows-sdk-1.0.0-rc.1-x64-release.zip`
-- `ash-pattern-system-windows-sdk-1.0.0-rc.1-arm64-release.zip`
+- `ash-pattern-system-windows-sdk-<rc-version>-x64-release.zip`
+- `ash-pattern-system-windows-sdk-<rc-version>-arm64-release.zip`
 - `qualification.json`
 - `release-notes.md`
 - `release-index.json`

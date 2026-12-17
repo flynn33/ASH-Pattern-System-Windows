@@ -404,6 +404,9 @@ TEST_CASE(diagnostics_occurrence_and_chain_position_do_not_change_identity) {
     ASSERT_EQ(Diagnostics{}.semantic_identity(*later), root->diagnostic_id);
     ASSERT_FALSE(Diagnostics{}.validate_chain(*later));
     later->sequence_number = 2;
+    ASSERT_EQ(later->schema_version, std::string("2.0"));
+    later->schema_version = "1.0";
+    ASSERT_FALSE(Diagnostics{}.validate_chain(*later));
     later->schema_version = "unknown";
     ASSERT_EQ(Diagnostics{}.semantic_identity(*later), root->diagnostic_id);
     ASSERT_FALSE(Diagnostics{}.validate_envelope(*later));

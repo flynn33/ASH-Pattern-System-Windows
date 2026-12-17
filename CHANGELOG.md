@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.0.0-dev.1 (unreleased)
+
+- Adopt [APS 2.0](windows/CANONICAL-DEFERENCE.md) data, schemas and conformance corpus. The fourth generator is `100110001`. Eight of 16 masks change. The code remains doubly even `[9,4,4]`.
+- Add [versioned codeword migration](windows/docs/sdk-migration.md#saved-masks-and-states). Expose both `b7` and `b8` in `RealmIdentity`. Rebuild consumers and regenerate persisted plans using `aps-windows-plan-3`.
+- Keep the policy, realization profiles, target provenance label and support export schema independent. Release packaging and hardware qualification remain pending.
+
 ## 1.0.0-rc.1
 
 - Add curated x64/ARM64 Release `/MT` static SDK packaging, generated identity, MSBuild guards and an isolated native sample.

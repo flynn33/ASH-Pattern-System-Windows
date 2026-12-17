@@ -208,7 +208,7 @@ if (-not $SkipManifest) {
     
     $manifest = [ordered]@{
         name            = 'ASH Pattern System Windows — Signing Manifest'
-        version         = '1.0.0-alpha'
+        version         = (Get-Content -LiteralPath (Join-Path $scriptDir '..\..\..\VERSION') -Raw).Trim()
         platform        = 'windows'
         generatedAt     = (Get-Date).ToString('o')
         certificate     = if ($certificate) {

@@ -31,6 +31,8 @@ int ConsumerApp::run(const std::filesystem::path& export_directory) const {
     require(normalized.state == state, "Normalization changed the realm");
     const auto resolved = transitions.resolve_transition(state, 1);
     const auto moved = transitions.apply_transition(state, resolved.codeword);
+    require(ash::to_int(resolved.codeword) == 29 && ash::to_int(moved.state) == 56,
+            "CW-01 must use the APS 2.0 coordinate order");
     const auto restored = transitions.apply_transition(moved.state, resolved.codeword);
     require(restored.state == state, "XOR transition was not an involution");
 

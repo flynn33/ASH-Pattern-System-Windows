@@ -1,36 +1,16 @@
 // ash/Codeword.hpp
 //
-// Canonical codeword set C ⊂ F2^9 — declarations only. Definitions in
-// windows/src/Codeword.cpp, transcribed verbatim from
-// specs/core/codeword-set.pseudo.md on main.
-//
-// Canonical source of truth:
-//   specs/core/codeword-set.pseudo.md on main
-//
-// Quote (from the canonical spec):
-//   "The canonical codeword set C has been extracted from published
-//    research materials. ... Length 9, Dimension 4, |C| = 16, minimum
-//    distance 4. [9, 4, 4] doubly-even. Weight distribution
-//    {0: 1, 4: 14, 8: 1}. Number of orbits 32 (= 512 / 16)."
-//
-// Structural property (canonical): every codeword has b8 = 0. This is
-// a verified algebraic fact of the specific [9, 4, 4] code. It does
-// NOT re-establish the 9th coordinate as a derived control or parity
-// dimension; all 9 coordinates remain structurally equal at the
-// foundational level.
-//
-// Implementation constraints (from the canonical spec):
-//   - Must use exactly the 16-codeword set specified — no more, no fewer
-//   - Must treat C as a fixed canonical constant, not a runtime choice
-//   - Must enforce that transformation codewords are members of C
-//   - Must NOT invent codewords outside C
-//   - Must NOT extend C beyond the 16 specified members
-//   - Must NOT use the b8 = 0 property to re-derive a control/parity bit
+// APS 2.0, specs/core/codeword-set.pseudo.md in the pinned core repository.
+// The doubly even [9, 4, 4] code contains 16 masks of weights 0, 4, and 8.
+// Every mask has b7 = 0. Eight masks flip b8. Both bits remain part of
+// the full state, and no bit is derived from the other coordinates.
 
 #pragma once
 
 #include <array>
 #include <cstddef>
+#include <optional>
+#include <string_view>
 
 #include "State.hpp"
 
@@ -39,6 +19,7 @@ namespace ash {
 // A codeword is a 9-bit vector in F2^9. Same underlying type as a state,
 // but semantically distinct: codewords are members of the fixed set C.
 using Codeword = Bit9State;
+inline constexpr std::string_view kCodewordRegistryVersion = "2.0";
 
 // |C| = 16 by the canonical [9, 4, 4] code parameters.
 inline constexpr std::size_t kCodewordCount = 16;
@@ -58,6 +39,12 @@ extern const std::array<Codeword, kCodewordGeneratorCount> kCodewordGenerators;
 // Returns true if `c` is a member of the canonical codeword set.
 // Linear scan over the 16-element table. Deterministic.
 [[nodiscard]] bool is_canonical_codeword(const Codeword& c) noexcept;
+
+// Migrate a mask with known registry provenance. APS 1.0 masks exchange
+// b7 and b8. APS 2.0 masks pass through. Unknown versions and masks
+// outside the declared registry return nullopt. Never use on raw states.
+[[nodiscard]] std::optional<Codeword> migrate_codeword_to_v2(
+    const Codeword& mask, std::string_view source_version) noexcept;
 
 // Returns true if the canonical set contains the zero codeword (identity).
 // Always true by construction; exposed for defensive tests.

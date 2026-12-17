@@ -9,7 +9,7 @@ material belong here. The SDK consumer boundary is the curated release payload,
 not a wholesale import of this repository.
 
 Canonical semantics are defined by the immutable external
-[APS 1.0.0-rc.3 source](https://github.com/flynn33/ASH-Pattern-System/tree/50d7e5ab88932a4a967ffc2c83bd18fae45b73c8).
+[APS 2.0.0-dev.1 source](https://github.com/flynn33/ASH-Pattern-System/tree/2587931f761f08049f43dbc004faf7b747d1976d).
 Copied specifications and historical handoffs in this repository do not override
 that authority. [Canonical deference](../windows/CANONICAL-DEFERENCE.md) records
 the owning precedence decisions and native realization boundary.
@@ -21,16 +21,18 @@ keep three roles distinct:
 
 | Role | Version | Immutable source commit |
 |---|---|---|
-| Canonical semantic authority | `1.0.0-rc.3` | `50d7e5ab88932a4a967ffc2c83bd18fae45b73c8` |
+| Canonical semantic authority | `2.0.0-dev.1` | `2587931f761f08049f43dbc004faf7b747d1976d` |
 | Engineering policy | `0.7.0` | `8dd6e75a06336491b249fac3577db75458db8c13` |
 | Realization-profile catalog | `0.7.2` | `82049af6b10d4dc21d24fb9c67f1b93155e4b7e3` |
 
 Updating a catalog does not upgrade engineering policy or redefine mathematics.
 The native profile `rfd.aps.windows.b1c05f1` names the original native baseline;
 the SDK product version and current source commit remain separate identities.
-Upstream [canonical repository governance](https://github.com/flynn33/ASH-Pattern-System/blob/50d7e5ab88932a4a967ffc2c83bd18fae45b73c8/governance/repository-governance.md)
+Upstream [canonical repository governance](https://github.com/flynn33/ASH-Pattern-System/blob/2587931f761f08049f43dbc004faf7b747d1976d/governance/repository-governance.md)
 is an external reference for its specification repository, not a ban on this
 product's native source or build/package files.
+
+The [2.0 migration note](math-change-notes/2026-12-16-aps-2-0-codewords.md) records the new fourth generator, the coordinate invariant and the effects on persisted records. The profile catalog retains its original identifiers. Qualification of the development SDK remains outstanding.
 
 ## Semantic and safety precedence
 
@@ -70,12 +72,11 @@ constitute human approval.
 
 ## GitHub checks and release evidence
 
-The actual local workflow is the [attribution sentinel](../.github/workflows/no-ai-attribution.yml),
-implemented by [no_attribution_check.py](../.github/scripts/no_attribution_check.py).
-Its responsibilities and event boundaries are documented in
-[GitHub governance agents](github-agents-governance.md). It checks attribution
-metadata and content; it does not execute mathematics, native conformance, builds
-or SDK consumer acceptance.
+The repository retains the [attribution checker](../.github/scripts/no_attribution_check.py).
+This checkout has no GitHub-hosted workflow for it.
+[GitHub governance](github-agents-governance.md) describes its event inputs.
+The checker examines attribution metadata and content. Native builds,
+mathematical conformance and SDK consumer acceptance require separate evidence.
 
 Native and artifact qualification use the supported
 [release verification entry point](../windows/packaging/verify-sdk-release.ps1)

@@ -1,6 +1,6 @@
 # SDK distribution decision
 
-The authorized product is a native static-library SDK. Version `1.0.0-rc.1` uses separate x64 and ARM64 Release ZIPs, each with one versioned root. The artifact is `ash-core.lib`, matching target `ash-core`.
+SDK `2.0.0-dev.1` is unreleased. The packager requires an explicit release candidate. A qualified version would distribute `ash-core.lib` in separate x64 and ARM64 Release ZIPs, each with a single versioned root.
 
 The exact payload includes curated headers, generated identity/compile guards, the matching Release `/MT` library, relocatable MSBuild props/targets, a standalone sample, license, consumer docs, product-owned SBOM inventory, manifest and internal checksums. Its allowlist is `../packaging/sdk/sdk-public-files.json`. `/Z7` embeds debug information in objects; no external producer PDB is required.
 
@@ -12,4 +12,4 @@ This SDK prerelease is unsigned. Hash verification does not imply Authenticode s
 
 Publication requires final clean-source gates, both archives, extracted consumers, independent review, actual wiki update, an immutable annotated tag and downloaded assets. ARM64 runtime/physical gaps can be named candidate limitations after cross-build/link checks; core failures still block publication.
 
-The required public asset names are `ash-pattern-system-windows-sdk-1.0.0-rc.1-x64-release.zip`, `ash-pattern-system-windows-sdk-1.0.0-rc.1-arm64-release.zip`, `qualification.json`, `release-notes.md`, `release-index.json` and `SHA256SUMS.txt`. This document defines the asset set and does not establish qualification or publication. Consult the exact released `qualification.json` for its bound source and asset bytes. The adopted canonical APS rc.3 pin and separate policy/profile pins are recorded in [canonical deference](../CANONICAL-DEFERENCE.md).
+For a qualified release candidate, replace `<rc-version>` with its version. The required public asset names are `ash-pattern-system-windows-sdk-<rc-version>-x64-release.zip`, `ash-pattern-system-windows-sdk-<rc-version>-arm64-release.zip`, `qualification.json`, `release-notes.md`, `release-index.json` and `SHA256SUMS.txt`. This document defines the asset set and does not establish qualification or publication. Consult the exact released `qualification.json` for its bound source and asset bytes. The adopted canonical APS 2.0 pin and separate policy/profile pins are recorded in [canonical deference](../CANONICAL-DEFERENCE.md).

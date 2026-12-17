@@ -22,7 +22,7 @@
 //   - MUST NOT suppress failure diagnostics
 //   - MUST NOT produce unexplained results
 //
-// Uses the APS 1.0 tri-state result model: PASS, FAIL, INDETERMINATE.
+// Uses the APS 2.0 tri-state result model: PASS, FAIL, INDETERMINATE.
 
 #pragma once
 

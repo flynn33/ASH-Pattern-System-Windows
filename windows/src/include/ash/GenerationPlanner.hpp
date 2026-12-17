@@ -145,7 +145,7 @@ struct GenerationPlan {
     std::map<std::string, std::string, std::less<>> metadata;
 };
 
-// Versioned native wire payload (aps-windows-plan-2). Ordered fields are encoded
+// Versioned native wire payload (aps-windows-plan-3). Ordered fields are encoded
 // as name:byte_count:value followed by LF; arrays carry counts; optional evidence
 // carries presence. Double measurements bind their exact IEEE-754 bits. The
 // plan hash is lowercase SHA-256 over these bytes, excluding only plan_hash.

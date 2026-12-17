@@ -34,7 +34,7 @@ Examples of concerns outside this Windows edition:
 
 Windows-specific choices belong in this repository when they are needed to build, test, package, or validate the Windows edition.
 
-Semantic behavior must remain consistent with the APS contract files bundled in this repository. If a platform decision conflicts with those semantics, the platform decision must be changed or recorded as an unresolved release blocker.
+The [pinned external APS specification](../windows/CANONICAL-DEFERENCE.md) defines the required behavior. Local specification copies and handoffs preserve earlier assumptions. Resolve any conflict between Windows behavior and the pinned authority before shipping.
 
 ## Success Condition
 

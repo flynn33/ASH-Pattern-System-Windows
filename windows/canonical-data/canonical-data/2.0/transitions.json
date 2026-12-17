@@ -10,7 +10,7 @@
     },
     {
       "codeword_id": "APS-CW-01",
-      "codeword_signature": "000011110",
+      "codeword_signature": "000011101",
       "is_identity": false,
       "operation": "XOR",
       "ordering_rank": 1,
@@ -18,7 +18,7 @@
     },
     {
       "codeword_id": "APS-CW-02",
-      "codeword_signature": "001100110",
+      "codeword_signature": "001100101",
       "is_identity": false,
       "operation": "XOR",
       "ordering_rank": 2,
@@ -34,7 +34,7 @@
     },
     {
       "codeword_id": "APS-CW-04",
-      "codeword_signature": "010101010",
+      "codeword_signature": "010101001",
       "is_identity": false,
       "operation": "XOR",
       "ordering_rank": 4,
@@ -58,7 +58,7 @@
     },
     {
       "codeword_id": "APS-CW-07",
-      "codeword_signature": "011010010",
+      "codeword_signature": "011010001",
       "is_identity": false,
       "operation": "XOR",
       "ordering_rank": 7,
@@ -74,7 +74,7 @@
     },
     {
       "codeword_id": "APS-CW-09",
-      "codeword_signature": "100110010",
+      "codeword_signature": "100110001",
       "is_identity": false,
       "operation": "XOR",
       "ordering_rank": 9,
@@ -82,7 +82,7 @@
     },
     {
       "codeword_id": "APS-CW-10",
-      "codeword_signature": "101001010",
+      "codeword_signature": "101001001",
       "is_identity": false,
       "operation": "XOR",
       "ordering_rank": 10,
@@ -98,7 +98,7 @@
     },
     {
       "codeword_id": "APS-CW-12",
-      "codeword_signature": "110000110",
+      "codeword_signature": "110000101",
       "is_identity": false,
       "operation": "XOR",
       "ordering_rank": 12,
@@ -122,12 +122,12 @@
     },
     {
       "codeword_id": "APS-CW-15",
-      "codeword_signature": "111111110",
+      "codeword_signature": "111111101",
       "is_identity": false,
       "operation": "XOR",
       "ordering_rank": 15,
       "transition_id": "APS-TRANSITION-CW-15"
     }
   ],
-  "version": "1.0"
+  "version": "2.0"
 }

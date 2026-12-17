@@ -27,13 +27,13 @@
         1,
         1,
         1,
-        1,
-        0
+        0,
+        1
       ],
       "codeword_id": "APS-CW-01",
       "is_identity": false,
       "ordering_rank": 1,
-      "signature": "000011110",
+      "signature": "000011101",
       "weight": 4
     },
     {
@@ -45,13 +45,13 @@
         0,
         0,
         1,
-        1,
-        0
+        0,
+        1
       ],
       "codeword_id": "APS-CW-02",
       "is_identity": false,
       "ordering_rank": 2,
-      "signature": "001100110",
+      "signature": "001100101",
       "weight": 4
     },
     {
@@ -81,13 +81,13 @@
         0,
         1,
         0,
-        1,
-        0
+        0,
+        1
       ],
       "codeword_id": "APS-CW-04",
       "is_identity": false,
       "ordering_rank": 4,
-      "signature": "010101010",
+      "signature": "010101001",
       "weight": 4
     },
     {
@@ -135,13 +135,13 @@
         1,
         0,
         0,
-        1,
-        0
+        0,
+        1
       ],
       "codeword_id": "APS-CW-07",
       "is_identity": false,
       "ordering_rank": 7,
-      "signature": "011010010",
+      "signature": "011010001",
       "weight": 4
     },
     {
@@ -171,13 +171,13 @@
         1,
         0,
         0,
-        1,
-        0
+        0,
+        1
       ],
       "codeword_id": "APS-CW-09",
       "is_identity": false,
       "ordering_rank": 9,
-      "signature": "100110010",
+      "signature": "100110001",
       "weight": 4
     },
     {
@@ -189,13 +189,13 @@
         0,
         1,
         0,
-        1,
-        0
+        0,
+        1
       ],
       "codeword_id": "APS-CW-10",
       "is_identity": false,
       "ordering_rank": 10,
-      "signature": "101001010",
+      "signature": "101001001",
       "weight": 4
     },
     {
@@ -225,13 +225,13 @@
         0,
         0,
         1,
-        1,
-        0
+        0,
+        1
       ],
       "codeword_id": "APS-CW-12",
       "is_identity": false,
       "ordering_rank": 12,
-      "signature": "110000110",
+      "signature": "110000101",
       "weight": 4
     },
     {
@@ -279,15 +279,15 @@
         1,
         1,
         1,
-        1,
-        0
+        0,
+        1
       ],
       "codeword_id": "APS-CW-15",
       "is_identity": false,
       "ordering_rank": 15,
-      "signature": "111111110",
+      "signature": "111111101",
       "weight": 8
     }
   ],
-  "version": "1.0"
+  "version": "2.0"
 }

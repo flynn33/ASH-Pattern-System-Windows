@@ -1,6 +1,7 @@
 {
   "realms": [
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -19,6 +20,7 @@
       "state_signature": "000000000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -37,6 +39,7 @@
       "state_signature": "000000001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -55,6 +58,7 @@
       "state_signature": "000000010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -73,6 +77,7 @@
       "state_signature": "000000011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -91,6 +96,7 @@
       "state_signature": "000000100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -109,6 +115,7 @@
       "state_signature": "000000101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -127,6 +134,7 @@
       "state_signature": "000000110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -145,6 +153,7 @@
       "state_signature": "000000111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -163,6 +172,7 @@
       "state_signature": "000001000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -181,6 +191,7 @@
       "state_signature": "000001001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -199,6 +210,7 @@
       "state_signature": "000001010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -217,6 +229,7 @@
       "state_signature": "000001011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -235,6 +248,7 @@
       "state_signature": "000001100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -253,6 +267,7 @@
       "state_signature": "000001101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -271,6 +286,7 @@
       "state_signature": "000001110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -289,6 +305,7 @@
       "state_signature": "000001111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -301,12 +318,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-14",
+      "orbit_id": "APS-ORBIT-13",
       "realm_id": "APS-REALM-016",
       "realm_index": 16,
       "state_signature": "000010000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -319,12 +337,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-15",
+      "orbit_id": "APS-ORBIT-12",
       "realm_id": "APS-REALM-017",
       "realm_index": 17,
       "state_signature": "000010001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -337,12 +356,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-12",
+      "orbit_id": "APS-ORBIT-15",
       "realm_id": "APS-REALM-018",
       "realm_index": 18,
       "state_signature": "000010010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -355,12 +375,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-13",
+      "orbit_id": "APS-ORBIT-14",
       "realm_id": "APS-REALM-019",
       "realm_index": 19,
       "state_signature": "000010011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -373,12 +394,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-10",
+      "orbit_id": "APS-ORBIT-09",
       "realm_id": "APS-REALM-020",
       "realm_index": 20,
       "state_signature": "000010100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -391,12 +413,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-11",
+      "orbit_id": "APS-ORBIT-08",
       "realm_id": "APS-REALM-021",
       "realm_index": 21,
       "state_signature": "000010101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -409,12 +432,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-08",
+      "orbit_id": "APS-ORBIT-11",
       "realm_id": "APS-REALM-022",
       "realm_index": 22,
       "state_signature": "000010110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -427,12 +451,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-09",
+      "orbit_id": "APS-ORBIT-10",
       "realm_id": "APS-REALM-023",
       "realm_index": 23,
       "state_signature": "000010111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -445,12 +470,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-06",
+      "orbit_id": "APS-ORBIT-05",
       "realm_id": "APS-REALM-024",
       "realm_index": 24,
       "state_signature": "000011000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -463,12 +489,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-07",
+      "orbit_id": "APS-ORBIT-04",
       "realm_id": "APS-REALM-025",
       "realm_index": 25,
       "state_signature": "000011001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -481,12 +508,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-04",
+      "orbit_id": "APS-ORBIT-07",
       "realm_id": "APS-REALM-026",
       "realm_index": 26,
       "state_signature": "000011010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -499,12 +527,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-05",
+      "orbit_id": "APS-ORBIT-06",
       "realm_id": "APS-REALM-027",
       "realm_index": 27,
       "state_signature": "000011011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -517,12 +546,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-02",
+      "orbit_id": "APS-ORBIT-01",
       "realm_id": "APS-REALM-028",
       "realm_index": 28,
       "state_signature": "000011100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -535,12 +565,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-03",
+      "orbit_id": "APS-ORBIT-00",
       "realm_id": "APS-REALM-029",
       "realm_index": 29,
       "state_signature": "000011101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -553,12 +584,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-00",
+      "orbit_id": "APS-ORBIT-03",
       "realm_id": "APS-REALM-030",
       "realm_index": 30,
       "state_signature": "000011110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -571,12 +603,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-01",
+      "orbit_id": "APS-ORBIT-02",
       "realm_id": "APS-REALM-031",
       "realm_index": 31,
       "state_signature": "000011111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -595,6 +628,7 @@
       "state_signature": "000100000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -613,6 +647,7 @@
       "state_signature": "000100001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -631,6 +666,7 @@
       "state_signature": "000100010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -649,6 +685,7 @@
       "state_signature": "000100011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -667,6 +704,7 @@
       "state_signature": "000100100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -685,6 +723,7 @@
       "state_signature": "000100101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -703,6 +742,7 @@
       "state_signature": "000100110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -721,6 +761,7 @@
       "state_signature": "000100111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -739,6 +780,7 @@
       "state_signature": "000101000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -757,6 +799,7 @@
       "state_signature": "000101001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -775,6 +818,7 @@
       "state_signature": "000101010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -793,6 +837,7 @@
       "state_signature": "000101011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -811,6 +856,7 @@
       "state_signature": "000101100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -829,6 +875,7 @@
       "state_signature": "000101101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -847,6 +894,7 @@
       "state_signature": "000101110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -865,6 +913,7 @@
       "state_signature": "000101111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -877,12 +926,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-30",
+      "orbit_id": "APS-ORBIT-29",
       "realm_id": "APS-REALM-048",
       "realm_index": 48,
       "state_signature": "000110000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -895,12 +945,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-31",
+      "orbit_id": "APS-ORBIT-28",
       "realm_id": "APS-REALM-049",
       "realm_index": 49,
       "state_signature": "000110001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -913,12 +964,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-28",
+      "orbit_id": "APS-ORBIT-31",
       "realm_id": "APS-REALM-050",
       "realm_index": 50,
       "state_signature": "000110010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -931,12 +983,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-29",
+      "orbit_id": "APS-ORBIT-30",
       "realm_id": "APS-REALM-051",
       "realm_index": 51,
       "state_signature": "000110011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -949,12 +1002,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-26",
+      "orbit_id": "APS-ORBIT-25",
       "realm_id": "APS-REALM-052",
       "realm_index": 52,
       "state_signature": "000110100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -967,12 +1021,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-27",
+      "orbit_id": "APS-ORBIT-24",
       "realm_id": "APS-REALM-053",
       "realm_index": 53,
       "state_signature": "000110101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -985,12 +1040,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-24",
+      "orbit_id": "APS-ORBIT-27",
       "realm_id": "APS-REALM-054",
       "realm_index": 54,
       "state_signature": "000110110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -1003,12 +1059,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-25",
+      "orbit_id": "APS-ORBIT-26",
       "realm_id": "APS-REALM-055",
       "realm_index": 55,
       "state_signature": "000110111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -1021,12 +1078,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-22",
+      "orbit_id": "APS-ORBIT-21",
       "realm_id": "APS-REALM-056",
       "realm_index": 56,
       "state_signature": "000111000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -1039,12 +1097,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-23",
+      "orbit_id": "APS-ORBIT-20",
       "realm_id": "APS-REALM-057",
       "realm_index": 57,
       "state_signature": "000111001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -1057,12 +1116,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-20",
+      "orbit_id": "APS-ORBIT-23",
       "realm_id": "APS-REALM-058",
       "realm_index": 58,
       "state_signature": "000111010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -1075,12 +1135,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-21",
+      "orbit_id": "APS-ORBIT-22",
       "realm_id": "APS-REALM-059",
       "realm_index": 59,
       "state_signature": "000111011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -1093,12 +1154,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-18",
+      "orbit_id": "APS-ORBIT-17",
       "realm_id": "APS-REALM-060",
       "realm_index": 60,
       "state_signature": "000111100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -1111,12 +1173,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-19",
+      "orbit_id": "APS-ORBIT-16",
       "realm_id": "APS-REALM-061",
       "realm_index": 61,
       "state_signature": "000111101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -1129,12 +1192,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-16",
+      "orbit_id": "APS-ORBIT-19",
       "realm_id": "APS-REALM-062",
       "realm_index": 62,
       "state_signature": "000111110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -1147,12 +1211,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-17",
+      "orbit_id": "APS-ORBIT-18",
       "realm_id": "APS-REALM-063",
       "realm_index": 63,
       "state_signature": "000111111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -1165,12 +1230,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-22",
+      "orbit_id": "APS-ORBIT-21",
       "realm_id": "APS-REALM-064",
       "realm_index": 64,
       "state_signature": "001000000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -1183,12 +1249,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-23",
+      "orbit_id": "APS-ORBIT-20",
       "realm_id": "APS-REALM-065",
       "realm_index": 65,
       "state_signature": "001000001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -1201,12 +1268,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-20",
+      "orbit_id": "APS-ORBIT-23",
       "realm_id": "APS-REALM-066",
       "realm_index": 66,
       "state_signature": "001000010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -1219,12 +1287,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-21",
+      "orbit_id": "APS-ORBIT-22",
       "realm_id": "APS-REALM-067",
       "realm_index": 67,
       "state_signature": "001000011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -1237,12 +1306,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-18",
+      "orbit_id": "APS-ORBIT-17",
       "realm_id": "APS-REALM-068",
       "realm_index": 68,
       "state_signature": "001000100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -1255,12 +1325,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-19",
+      "orbit_id": "APS-ORBIT-16",
       "realm_id": "APS-REALM-069",
       "realm_index": 69,
       "state_signature": "001000101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -1273,12 +1344,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-16",
+      "orbit_id": "APS-ORBIT-19",
       "realm_id": "APS-REALM-070",
       "realm_index": 70,
       "state_signature": "001000110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -1291,12 +1363,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-17",
+      "orbit_id": "APS-ORBIT-18",
       "realm_id": "APS-REALM-071",
       "realm_index": 71,
       "state_signature": "001000111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -1309,12 +1382,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-30",
+      "orbit_id": "APS-ORBIT-29",
       "realm_id": "APS-REALM-072",
       "realm_index": 72,
       "state_signature": "001001000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -1327,12 +1401,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-31",
+      "orbit_id": "APS-ORBIT-28",
       "realm_id": "APS-REALM-073",
       "realm_index": 73,
       "state_signature": "001001001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -1345,12 +1420,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-28",
+      "orbit_id": "APS-ORBIT-31",
       "realm_id": "APS-REALM-074",
       "realm_index": 74,
       "state_signature": "001001010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -1363,12 +1439,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-29",
+      "orbit_id": "APS-ORBIT-30",
       "realm_id": "APS-REALM-075",
       "realm_index": 75,
       "state_signature": "001001011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -1381,12 +1458,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-26",
+      "orbit_id": "APS-ORBIT-25",
       "realm_id": "APS-REALM-076",
       "realm_index": 76,
       "state_signature": "001001100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -1399,12 +1477,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-27",
+      "orbit_id": "APS-ORBIT-24",
       "realm_id": "APS-REALM-077",
       "realm_index": 77,
       "state_signature": "001001101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -1417,12 +1496,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-24",
+      "orbit_id": "APS-ORBIT-27",
       "realm_id": "APS-REALM-078",
       "realm_index": 78,
       "state_signature": "001001110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -1435,12 +1515,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-25",
+      "orbit_id": "APS-ORBIT-26",
       "realm_id": "APS-REALM-079",
       "realm_index": 79,
       "state_signature": "001001111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -1459,6 +1540,7 @@
       "state_signature": "001010000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -1477,6 +1559,7 @@
       "state_signature": "001010001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -1495,6 +1578,7 @@
       "state_signature": "001010010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -1513,6 +1597,7 @@
       "state_signature": "001010011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -1531,6 +1616,7 @@
       "state_signature": "001010100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -1549,6 +1635,7 @@
       "state_signature": "001010101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -1567,6 +1654,7 @@
       "state_signature": "001010110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -1585,6 +1673,7 @@
       "state_signature": "001010111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -1603,6 +1692,7 @@
       "state_signature": "001011000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -1621,6 +1711,7 @@
       "state_signature": "001011001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -1639,6 +1730,7 @@
       "state_signature": "001011010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -1657,6 +1749,7 @@
       "state_signature": "001011011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -1675,6 +1768,7 @@
       "state_signature": "001011100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -1693,6 +1787,7 @@
       "state_signature": "001011101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -1711,6 +1806,7 @@
       "state_signature": "001011110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -1729,6 +1825,7 @@
       "state_signature": "001011111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -1741,12 +1838,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-06",
+      "orbit_id": "APS-ORBIT-05",
       "realm_id": "APS-REALM-096",
       "realm_index": 96,
       "state_signature": "001100000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -1759,12 +1857,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-07",
+      "orbit_id": "APS-ORBIT-04",
       "realm_id": "APS-REALM-097",
       "realm_index": 97,
       "state_signature": "001100001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -1777,12 +1876,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-04",
+      "orbit_id": "APS-ORBIT-07",
       "realm_id": "APS-REALM-098",
       "realm_index": 98,
       "state_signature": "001100010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -1795,12 +1895,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-05",
+      "orbit_id": "APS-ORBIT-06",
       "realm_id": "APS-REALM-099",
       "realm_index": 99,
       "state_signature": "001100011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -1813,12 +1914,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-02",
+      "orbit_id": "APS-ORBIT-01",
       "realm_id": "APS-REALM-100",
       "realm_index": 100,
       "state_signature": "001100100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -1831,12 +1933,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-03",
+      "orbit_id": "APS-ORBIT-00",
       "realm_id": "APS-REALM-101",
       "realm_index": 101,
       "state_signature": "001100101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -1849,12 +1952,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-00",
+      "orbit_id": "APS-ORBIT-03",
       "realm_id": "APS-REALM-102",
       "realm_index": 102,
       "state_signature": "001100110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -1867,12 +1971,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-01",
+      "orbit_id": "APS-ORBIT-02",
       "realm_id": "APS-REALM-103",
       "realm_index": 103,
       "state_signature": "001100111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -1885,12 +1990,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-14",
+      "orbit_id": "APS-ORBIT-13",
       "realm_id": "APS-REALM-104",
       "realm_index": 104,
       "state_signature": "001101000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -1903,12 +2009,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-15",
+      "orbit_id": "APS-ORBIT-12",
       "realm_id": "APS-REALM-105",
       "realm_index": 105,
       "state_signature": "001101001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -1921,12 +2028,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-12",
+      "orbit_id": "APS-ORBIT-15",
       "realm_id": "APS-REALM-106",
       "realm_index": 106,
       "state_signature": "001101010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -1939,12 +2047,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-13",
+      "orbit_id": "APS-ORBIT-14",
       "realm_id": "APS-REALM-107",
       "realm_index": 107,
       "state_signature": "001101011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -1957,12 +2066,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-10",
+      "orbit_id": "APS-ORBIT-09",
       "realm_id": "APS-REALM-108",
       "realm_index": 108,
       "state_signature": "001101100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -1975,12 +2085,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-11",
+      "orbit_id": "APS-ORBIT-08",
       "realm_id": "APS-REALM-109",
       "realm_index": 109,
       "state_signature": "001101101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -1993,12 +2104,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-08",
+      "orbit_id": "APS-ORBIT-11",
       "realm_id": "APS-REALM-110",
       "realm_index": 110,
       "state_signature": "001101110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -2011,12 +2123,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-09",
+      "orbit_id": "APS-ORBIT-10",
       "realm_id": "APS-REALM-111",
       "realm_index": 111,
       "state_signature": "001101111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -2035,6 +2148,7 @@
       "state_signature": "001110000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -2053,6 +2167,7 @@
       "state_signature": "001110001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -2071,6 +2186,7 @@
       "state_signature": "001110010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -2089,6 +2205,7 @@
       "state_signature": "001110011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -2107,6 +2224,7 @@
       "state_signature": "001110100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -2125,6 +2243,7 @@
       "state_signature": "001110101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -2143,6 +2262,7 @@
       "state_signature": "001110110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -2161,6 +2281,7 @@
       "state_signature": "001110111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -2179,6 +2300,7 @@
       "state_signature": "001111000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -2197,6 +2319,7 @@
       "state_signature": "001111001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -2215,6 +2338,7 @@
       "state_signature": "001111010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -2233,6 +2357,7 @@
       "state_signature": "001111011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -2251,6 +2376,7 @@
       "state_signature": "001111100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -2269,6 +2395,7 @@
       "state_signature": "001111101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -2287,6 +2414,7 @@
       "state_signature": "001111110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -2305,6 +2433,7 @@
       "state_signature": "001111111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -2317,12 +2446,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-26",
+      "orbit_id": "APS-ORBIT-25",
       "realm_id": "APS-REALM-128",
       "realm_index": 128,
       "state_signature": "010000000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -2335,12 +2465,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-27",
+      "orbit_id": "APS-ORBIT-24",
       "realm_id": "APS-REALM-129",
       "realm_index": 129,
       "state_signature": "010000001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -2353,12 +2484,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-24",
+      "orbit_id": "APS-ORBIT-27",
       "realm_id": "APS-REALM-130",
       "realm_index": 130,
       "state_signature": "010000010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -2371,12 +2503,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-25",
+      "orbit_id": "APS-ORBIT-26",
       "realm_id": "APS-REALM-131",
       "realm_index": 131,
       "state_signature": "010000011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -2389,12 +2522,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-30",
+      "orbit_id": "APS-ORBIT-29",
       "realm_id": "APS-REALM-132",
       "realm_index": 132,
       "state_signature": "010000100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -2407,12 +2541,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-31",
+      "orbit_id": "APS-ORBIT-28",
       "realm_id": "APS-REALM-133",
       "realm_index": 133,
       "state_signature": "010000101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -2425,12 +2560,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-28",
+      "orbit_id": "APS-ORBIT-31",
       "realm_id": "APS-REALM-134",
       "realm_index": 134,
       "state_signature": "010000110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -2443,12 +2579,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-29",
+      "orbit_id": "APS-ORBIT-30",
       "realm_id": "APS-REALM-135",
       "realm_index": 135,
       "state_signature": "010000111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -2461,12 +2598,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-18",
+      "orbit_id": "APS-ORBIT-17",
       "realm_id": "APS-REALM-136",
       "realm_index": 136,
       "state_signature": "010001000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -2479,12 +2617,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-19",
+      "orbit_id": "APS-ORBIT-16",
       "realm_id": "APS-REALM-137",
       "realm_index": 137,
       "state_signature": "010001001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -2497,12 +2636,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-16",
+      "orbit_id": "APS-ORBIT-19",
       "realm_id": "APS-REALM-138",
       "realm_index": 138,
       "state_signature": "010001010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -2515,12 +2655,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-17",
+      "orbit_id": "APS-ORBIT-18",
       "realm_id": "APS-REALM-139",
       "realm_index": 139,
       "state_signature": "010001011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -2533,12 +2674,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-22",
+      "orbit_id": "APS-ORBIT-21",
       "realm_id": "APS-REALM-140",
       "realm_index": 140,
       "state_signature": "010001100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -2551,12 +2693,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-23",
+      "orbit_id": "APS-ORBIT-20",
       "realm_id": "APS-REALM-141",
       "realm_index": 141,
       "state_signature": "010001101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -2569,12 +2712,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-20",
+      "orbit_id": "APS-ORBIT-23",
       "realm_id": "APS-REALM-142",
       "realm_index": 142,
       "state_signature": "010001110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -2587,12 +2731,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-21",
+      "orbit_id": "APS-ORBIT-22",
       "realm_id": "APS-REALM-143",
       "realm_index": 143,
       "state_signature": "010001111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -2611,6 +2756,7 @@
       "state_signature": "010010000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -2629,6 +2775,7 @@
       "state_signature": "010010001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -2647,6 +2794,7 @@
       "state_signature": "010010010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -2665,6 +2813,7 @@
       "state_signature": "010010011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -2683,6 +2832,7 @@
       "state_signature": "010010100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -2701,6 +2851,7 @@
       "state_signature": "010010101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -2719,6 +2870,7 @@
       "state_signature": "010010110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -2737,6 +2889,7 @@
       "state_signature": "010010111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -2755,6 +2908,7 @@
       "state_signature": "010011000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -2773,6 +2927,7 @@
       "state_signature": "010011001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -2791,6 +2946,7 @@
       "state_signature": "010011010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -2809,6 +2965,7 @@
       "state_signature": "010011011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -2827,6 +2984,7 @@
       "state_signature": "010011100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -2845,6 +3003,7 @@
       "state_signature": "010011101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -2863,6 +3022,7 @@
       "state_signature": "010011110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -2881,6 +3041,7 @@
       "state_signature": "010011111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -2893,12 +3054,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-10",
+      "orbit_id": "APS-ORBIT-09",
       "realm_id": "APS-REALM-160",
       "realm_index": 160,
       "state_signature": "010100000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -2911,12 +3073,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-11",
+      "orbit_id": "APS-ORBIT-08",
       "realm_id": "APS-REALM-161",
       "realm_index": 161,
       "state_signature": "010100001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -2929,12 +3092,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-08",
+      "orbit_id": "APS-ORBIT-11",
       "realm_id": "APS-REALM-162",
       "realm_index": 162,
       "state_signature": "010100010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -2947,12 +3111,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-09",
+      "orbit_id": "APS-ORBIT-10",
       "realm_id": "APS-REALM-163",
       "realm_index": 163,
       "state_signature": "010100011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -2965,12 +3130,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-14",
+      "orbit_id": "APS-ORBIT-13",
       "realm_id": "APS-REALM-164",
       "realm_index": 164,
       "state_signature": "010100100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -2983,12 +3149,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-15",
+      "orbit_id": "APS-ORBIT-12",
       "realm_id": "APS-REALM-165",
       "realm_index": 165,
       "state_signature": "010100101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -3001,12 +3168,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-12",
+      "orbit_id": "APS-ORBIT-15",
       "realm_id": "APS-REALM-166",
       "realm_index": 166,
       "state_signature": "010100110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -3019,12 +3187,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-13",
+      "orbit_id": "APS-ORBIT-14",
       "realm_id": "APS-REALM-167",
       "realm_index": 167,
       "state_signature": "010100111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -3037,12 +3206,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-02",
+      "orbit_id": "APS-ORBIT-01",
       "realm_id": "APS-REALM-168",
       "realm_index": 168,
       "state_signature": "010101000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -3055,12 +3225,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-03",
+      "orbit_id": "APS-ORBIT-00",
       "realm_id": "APS-REALM-169",
       "realm_index": 169,
       "state_signature": "010101001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -3073,12 +3244,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-00",
+      "orbit_id": "APS-ORBIT-03",
       "realm_id": "APS-REALM-170",
       "realm_index": 170,
       "state_signature": "010101010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -3091,12 +3263,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-01",
+      "orbit_id": "APS-ORBIT-02",
       "realm_id": "APS-REALM-171",
       "realm_index": 171,
       "state_signature": "010101011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -3109,12 +3282,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-06",
+      "orbit_id": "APS-ORBIT-05",
       "realm_id": "APS-REALM-172",
       "realm_index": 172,
       "state_signature": "010101100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -3127,12 +3301,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-07",
+      "orbit_id": "APS-ORBIT-04",
       "realm_id": "APS-REALM-173",
       "realm_index": 173,
       "state_signature": "010101101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -3145,12 +3320,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-04",
+      "orbit_id": "APS-ORBIT-07",
       "realm_id": "APS-REALM-174",
       "realm_index": 174,
       "state_signature": "010101110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -3163,12 +3339,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-05",
+      "orbit_id": "APS-ORBIT-06",
       "realm_id": "APS-REALM-175",
       "realm_index": 175,
       "state_signature": "010101111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -3187,6 +3364,7 @@
       "state_signature": "010110000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -3205,6 +3383,7 @@
       "state_signature": "010110001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -3223,6 +3402,7 @@
       "state_signature": "010110010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -3241,6 +3421,7 @@
       "state_signature": "010110011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -3259,6 +3440,7 @@
       "state_signature": "010110100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -3277,6 +3459,7 @@
       "state_signature": "010110101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -3295,6 +3478,7 @@
       "state_signature": "010110110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -3313,6 +3497,7 @@
       "state_signature": "010110111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -3331,6 +3516,7 @@
       "state_signature": "010111000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -3349,6 +3535,7 @@
       "state_signature": "010111001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -3367,6 +3554,7 @@
       "state_signature": "010111010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -3385,6 +3573,7 @@
       "state_signature": "010111011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -3403,6 +3592,7 @@
       "state_signature": "010111100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -3421,6 +3611,7 @@
       "state_signature": "010111101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -3439,6 +3630,7 @@
       "state_signature": "010111110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -3457,6 +3649,7 @@
       "state_signature": "010111111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -3475,6 +3668,7 @@
       "state_signature": "011000000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -3493,6 +3687,7 @@
       "state_signature": "011000001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -3511,6 +3706,7 @@
       "state_signature": "011000010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -3529,6 +3725,7 @@
       "state_signature": "011000011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -3547,6 +3744,7 @@
       "state_signature": "011000100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -3565,6 +3763,7 @@
       "state_signature": "011000101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -3583,6 +3782,7 @@
       "state_signature": "011000110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -3601,6 +3801,7 @@
       "state_signature": "011000111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -3619,6 +3820,7 @@
       "state_signature": "011001000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -3637,6 +3839,7 @@
       "state_signature": "011001001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -3655,6 +3858,7 @@
       "state_signature": "011001010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -3673,6 +3877,7 @@
       "state_signature": "011001011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -3691,6 +3896,7 @@
       "state_signature": "011001100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -3709,6 +3915,7 @@
       "state_signature": "011001101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -3727,6 +3934,7 @@
       "state_signature": "011001110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -3745,6 +3953,7 @@
       "state_signature": "011001111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -3757,12 +3966,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-02",
+      "orbit_id": "APS-ORBIT-01",
       "realm_id": "APS-REALM-208",
       "realm_index": 208,
       "state_signature": "011010000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -3775,12 +3985,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-03",
+      "orbit_id": "APS-ORBIT-00",
       "realm_id": "APS-REALM-209",
       "realm_index": 209,
       "state_signature": "011010001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -3793,12 +4004,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-00",
+      "orbit_id": "APS-ORBIT-03",
       "realm_id": "APS-REALM-210",
       "realm_index": 210,
       "state_signature": "011010010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -3811,12 +4023,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-01",
+      "orbit_id": "APS-ORBIT-02",
       "realm_id": "APS-REALM-211",
       "realm_index": 211,
       "state_signature": "011010011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -3829,12 +4042,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-06",
+      "orbit_id": "APS-ORBIT-05",
       "realm_id": "APS-REALM-212",
       "realm_index": 212,
       "state_signature": "011010100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -3847,12 +4061,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-07",
+      "orbit_id": "APS-ORBIT-04",
       "realm_id": "APS-REALM-213",
       "realm_index": 213,
       "state_signature": "011010101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -3865,12 +4080,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-04",
+      "orbit_id": "APS-ORBIT-07",
       "realm_id": "APS-REALM-214",
       "realm_index": 214,
       "state_signature": "011010110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -3883,12 +4099,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-05",
+      "orbit_id": "APS-ORBIT-06",
       "realm_id": "APS-REALM-215",
       "realm_index": 215,
       "state_signature": "011010111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -3901,12 +4118,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-10",
+      "orbit_id": "APS-ORBIT-09",
       "realm_id": "APS-REALM-216",
       "realm_index": 216,
       "state_signature": "011011000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -3919,12 +4137,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-11",
+      "orbit_id": "APS-ORBIT-08",
       "realm_id": "APS-REALM-217",
       "realm_index": 217,
       "state_signature": "011011001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -3937,12 +4156,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-08",
+      "orbit_id": "APS-ORBIT-11",
       "realm_id": "APS-REALM-218",
       "realm_index": 218,
       "state_signature": "011011010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -3955,12 +4175,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-09",
+      "orbit_id": "APS-ORBIT-10",
       "realm_id": "APS-REALM-219",
       "realm_index": 219,
       "state_signature": "011011011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -3973,12 +4194,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-14",
+      "orbit_id": "APS-ORBIT-13",
       "realm_id": "APS-REALM-220",
       "realm_index": 220,
       "state_signature": "011011100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -3991,12 +4213,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-15",
+      "orbit_id": "APS-ORBIT-12",
       "realm_id": "APS-REALM-221",
       "realm_index": 221,
       "state_signature": "011011101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -4009,12 +4232,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-12",
+      "orbit_id": "APS-ORBIT-15",
       "realm_id": "APS-REALM-222",
       "realm_index": 222,
       "state_signature": "011011110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -4027,12 +4251,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-13",
+      "orbit_id": "APS-ORBIT-14",
       "realm_id": "APS-REALM-223",
       "realm_index": 223,
       "state_signature": "011011111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -4051,6 +4276,7 @@
       "state_signature": "011100000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -4069,6 +4295,7 @@
       "state_signature": "011100001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -4087,6 +4314,7 @@
       "state_signature": "011100010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -4105,6 +4333,7 @@
       "state_signature": "011100011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -4123,6 +4352,7 @@
       "state_signature": "011100100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -4141,6 +4371,7 @@
       "state_signature": "011100101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -4159,6 +4390,7 @@
       "state_signature": "011100110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -4177,6 +4409,7 @@
       "state_signature": "011100111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -4195,6 +4428,7 @@
       "state_signature": "011101000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -4213,6 +4447,7 @@
       "state_signature": "011101001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -4231,6 +4466,7 @@
       "state_signature": "011101010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -4249,6 +4485,7 @@
       "state_signature": "011101011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -4267,6 +4504,7 @@
       "state_signature": "011101100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -4285,6 +4523,7 @@
       "state_signature": "011101101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -4303,6 +4542,7 @@
       "state_signature": "011101110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -4321,6 +4561,7 @@
       "state_signature": "011101111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -4333,12 +4574,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-18",
+      "orbit_id": "APS-ORBIT-17",
       "realm_id": "APS-REALM-240",
       "realm_index": 240,
       "state_signature": "011110000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -4351,12 +4593,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-19",
+      "orbit_id": "APS-ORBIT-16",
       "realm_id": "APS-REALM-241",
       "realm_index": 241,
       "state_signature": "011110001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -4369,12 +4612,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-16",
+      "orbit_id": "APS-ORBIT-19",
       "realm_id": "APS-REALM-242",
       "realm_index": 242,
       "state_signature": "011110010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -4387,12 +4631,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-17",
+      "orbit_id": "APS-ORBIT-18",
       "realm_id": "APS-REALM-243",
       "realm_index": 243,
       "state_signature": "011110011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -4405,12 +4650,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-22",
+      "orbit_id": "APS-ORBIT-21",
       "realm_id": "APS-REALM-244",
       "realm_index": 244,
       "state_signature": "011110100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -4423,12 +4669,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-23",
+      "orbit_id": "APS-ORBIT-20",
       "realm_id": "APS-REALM-245",
       "realm_index": 245,
       "state_signature": "011110101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -4441,12 +4688,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-20",
+      "orbit_id": "APS-ORBIT-23",
       "realm_id": "APS-REALM-246",
       "realm_index": 246,
       "state_signature": "011110110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -4459,12 +4707,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-21",
+      "orbit_id": "APS-ORBIT-22",
       "realm_id": "APS-REALM-247",
       "realm_index": 247,
       "state_signature": "011110111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -4477,12 +4726,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-26",
+      "orbit_id": "APS-ORBIT-25",
       "realm_id": "APS-REALM-248",
       "realm_index": 248,
       "state_signature": "011111000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -4495,12 +4745,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-27",
+      "orbit_id": "APS-ORBIT-24",
       "realm_id": "APS-REALM-249",
       "realm_index": 249,
       "state_signature": "011111001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -4513,12 +4764,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-24",
+      "orbit_id": "APS-ORBIT-27",
       "realm_id": "APS-REALM-250",
       "realm_index": 250,
       "state_signature": "011111010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -4531,12 +4783,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-25",
+      "orbit_id": "APS-ORBIT-26",
       "realm_id": "APS-REALM-251",
       "realm_index": 251,
       "state_signature": "011111011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         0,
@@ -4549,12 +4802,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-30",
+      "orbit_id": "APS-ORBIT-29",
       "realm_id": "APS-REALM-252",
       "realm_index": 252,
       "state_signature": "011111100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         0,
@@ -4567,12 +4821,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-31",
+      "orbit_id": "APS-ORBIT-28",
       "realm_id": "APS-REALM-253",
       "realm_index": 253,
       "state_signature": "011111101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         0,
@@ -4585,12 +4840,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-28",
+      "orbit_id": "APS-ORBIT-31",
       "realm_id": "APS-REALM-254",
       "realm_index": 254,
       "state_signature": "011111110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         0,
@@ -4603,12 +4859,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-29",
+      "orbit_id": "APS-ORBIT-30",
       "realm_id": "APS-REALM-255",
       "realm_index": 255,
       "state_signature": "011111111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -4627,6 +4884,7 @@
       "state_signature": "100000000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -4645,6 +4903,7 @@
       "state_signature": "100000001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -4663,6 +4922,7 @@
       "state_signature": "100000010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -4681,6 +4941,7 @@
       "state_signature": "100000011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -4699,6 +4960,7 @@
       "state_signature": "100000100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -4717,6 +4979,7 @@
       "state_signature": "100000101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -4735,6 +4998,7 @@
       "state_signature": "100000110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -4753,6 +5017,7 @@
       "state_signature": "100000111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -4771,6 +5036,7 @@
       "state_signature": "100001000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -4789,6 +5055,7 @@
       "state_signature": "100001001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -4807,6 +5074,7 @@
       "state_signature": "100001010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -4825,6 +5093,7 @@
       "state_signature": "100001011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -4843,6 +5112,7 @@
       "state_signature": "100001100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -4861,6 +5131,7 @@
       "state_signature": "100001101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -4879,6 +5150,7 @@
       "state_signature": "100001110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -4897,6 +5169,7 @@
       "state_signature": "100001111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -4909,12 +5182,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-18",
+      "orbit_id": "APS-ORBIT-17",
       "realm_id": "APS-REALM-272",
       "realm_index": 272,
       "state_signature": "100010000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -4927,12 +5201,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-19",
+      "orbit_id": "APS-ORBIT-16",
       "realm_id": "APS-REALM-273",
       "realm_index": 273,
       "state_signature": "100010001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -4945,12 +5220,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-16",
+      "orbit_id": "APS-ORBIT-19",
       "realm_id": "APS-REALM-274",
       "realm_index": 274,
       "state_signature": "100010010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -4963,12 +5239,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-17",
+      "orbit_id": "APS-ORBIT-18",
       "realm_id": "APS-REALM-275",
       "realm_index": 275,
       "state_signature": "100010011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -4981,12 +5258,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-22",
+      "orbit_id": "APS-ORBIT-21",
       "realm_id": "APS-REALM-276",
       "realm_index": 276,
       "state_signature": "100010100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -4999,12 +5277,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-23",
+      "orbit_id": "APS-ORBIT-20",
       "realm_id": "APS-REALM-277",
       "realm_index": 277,
       "state_signature": "100010101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -5017,12 +5296,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-20",
+      "orbit_id": "APS-ORBIT-23",
       "realm_id": "APS-REALM-278",
       "realm_index": 278,
       "state_signature": "100010110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -5035,12 +5315,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-21",
+      "orbit_id": "APS-ORBIT-22",
       "realm_id": "APS-REALM-279",
       "realm_index": 279,
       "state_signature": "100010111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -5053,12 +5334,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-26",
+      "orbit_id": "APS-ORBIT-25",
       "realm_id": "APS-REALM-280",
       "realm_index": 280,
       "state_signature": "100011000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -5071,12 +5353,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-27",
+      "orbit_id": "APS-ORBIT-24",
       "realm_id": "APS-REALM-281",
       "realm_index": 281,
       "state_signature": "100011001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -5089,12 +5372,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-24",
+      "orbit_id": "APS-ORBIT-27",
       "realm_id": "APS-REALM-282",
       "realm_index": 282,
       "state_signature": "100011010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -5107,12 +5391,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-25",
+      "orbit_id": "APS-ORBIT-26",
       "realm_id": "APS-REALM-283",
       "realm_index": 283,
       "state_signature": "100011011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -5125,12 +5410,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-30",
+      "orbit_id": "APS-ORBIT-29",
       "realm_id": "APS-REALM-284",
       "realm_index": 284,
       "state_signature": "100011100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -5143,12 +5429,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-31",
+      "orbit_id": "APS-ORBIT-28",
       "realm_id": "APS-REALM-285",
       "realm_index": 285,
       "state_signature": "100011101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -5161,12 +5448,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-28",
+      "orbit_id": "APS-ORBIT-31",
       "realm_id": "APS-REALM-286",
       "realm_index": 286,
       "state_signature": "100011110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -5179,12 +5467,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-29",
+      "orbit_id": "APS-ORBIT-30",
       "realm_id": "APS-REALM-287",
       "realm_index": 287,
       "state_signature": "100011111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -5203,6 +5492,7 @@
       "state_signature": "100100000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -5221,6 +5511,7 @@
       "state_signature": "100100001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -5239,6 +5530,7 @@
       "state_signature": "100100010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -5257,6 +5549,7 @@
       "state_signature": "100100011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -5275,6 +5568,7 @@
       "state_signature": "100100100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -5293,6 +5587,7 @@
       "state_signature": "100100101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -5311,6 +5606,7 @@
       "state_signature": "100100110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -5329,6 +5625,7 @@
       "state_signature": "100100111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -5347,6 +5644,7 @@
       "state_signature": "100101000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -5365,6 +5663,7 @@
       "state_signature": "100101001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -5383,6 +5682,7 @@
       "state_signature": "100101010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -5401,6 +5701,7 @@
       "state_signature": "100101011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -5419,6 +5720,7 @@
       "state_signature": "100101100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -5437,6 +5739,7 @@
       "state_signature": "100101101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -5455,6 +5758,7 @@
       "state_signature": "100101110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -5473,6 +5777,7 @@
       "state_signature": "100101111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -5485,12 +5790,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-02",
+      "orbit_id": "APS-ORBIT-01",
       "realm_id": "APS-REALM-304",
       "realm_index": 304,
       "state_signature": "100110000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -5503,12 +5809,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-03",
+      "orbit_id": "APS-ORBIT-00",
       "realm_id": "APS-REALM-305",
       "realm_index": 305,
       "state_signature": "100110001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -5521,12 +5828,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-00",
+      "orbit_id": "APS-ORBIT-03",
       "realm_id": "APS-REALM-306",
       "realm_index": 306,
       "state_signature": "100110010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -5539,12 +5847,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-01",
+      "orbit_id": "APS-ORBIT-02",
       "realm_id": "APS-REALM-307",
       "realm_index": 307,
       "state_signature": "100110011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -5557,12 +5866,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-06",
+      "orbit_id": "APS-ORBIT-05",
       "realm_id": "APS-REALM-308",
       "realm_index": 308,
       "state_signature": "100110100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -5575,12 +5885,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-07",
+      "orbit_id": "APS-ORBIT-04",
       "realm_id": "APS-REALM-309",
       "realm_index": 309,
       "state_signature": "100110101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -5593,12 +5904,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-04",
+      "orbit_id": "APS-ORBIT-07",
       "realm_id": "APS-REALM-310",
       "realm_index": 310,
       "state_signature": "100110110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -5611,12 +5923,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-05",
+      "orbit_id": "APS-ORBIT-06",
       "realm_id": "APS-REALM-311",
       "realm_index": 311,
       "state_signature": "100110111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -5629,12 +5942,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-10",
+      "orbit_id": "APS-ORBIT-09",
       "realm_id": "APS-REALM-312",
       "realm_index": 312,
       "state_signature": "100111000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -5647,12 +5961,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-11",
+      "orbit_id": "APS-ORBIT-08",
       "realm_id": "APS-REALM-313",
       "realm_index": 313,
       "state_signature": "100111001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -5665,12 +5980,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-08",
+      "orbit_id": "APS-ORBIT-11",
       "realm_id": "APS-REALM-314",
       "realm_index": 314,
       "state_signature": "100111010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -5683,12 +5999,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-09",
+      "orbit_id": "APS-ORBIT-10",
       "realm_id": "APS-REALM-315",
       "realm_index": 315,
       "state_signature": "100111011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -5701,12 +6018,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-14",
+      "orbit_id": "APS-ORBIT-13",
       "realm_id": "APS-REALM-316",
       "realm_index": 316,
       "state_signature": "100111100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -5719,12 +6037,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-15",
+      "orbit_id": "APS-ORBIT-12",
       "realm_id": "APS-REALM-317",
       "realm_index": 317,
       "state_signature": "100111101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -5737,12 +6056,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-12",
+      "orbit_id": "APS-ORBIT-15",
       "realm_id": "APS-REALM-318",
       "realm_index": 318,
       "state_signature": "100111110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -5755,12 +6075,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-13",
+      "orbit_id": "APS-ORBIT-14",
       "realm_id": "APS-REALM-319",
       "realm_index": 319,
       "state_signature": "100111111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -5773,12 +6094,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-10",
+      "orbit_id": "APS-ORBIT-09",
       "realm_id": "APS-REALM-320",
       "realm_index": 320,
       "state_signature": "101000000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -5791,12 +6113,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-11",
+      "orbit_id": "APS-ORBIT-08",
       "realm_id": "APS-REALM-321",
       "realm_index": 321,
       "state_signature": "101000001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -5809,12 +6132,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-08",
+      "orbit_id": "APS-ORBIT-11",
       "realm_id": "APS-REALM-322",
       "realm_index": 322,
       "state_signature": "101000010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -5827,12 +6151,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-09",
+      "orbit_id": "APS-ORBIT-10",
       "realm_id": "APS-REALM-323",
       "realm_index": 323,
       "state_signature": "101000011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -5845,12 +6170,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-14",
+      "orbit_id": "APS-ORBIT-13",
       "realm_id": "APS-REALM-324",
       "realm_index": 324,
       "state_signature": "101000100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -5863,12 +6189,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-15",
+      "orbit_id": "APS-ORBIT-12",
       "realm_id": "APS-REALM-325",
       "realm_index": 325,
       "state_signature": "101000101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -5881,12 +6208,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-12",
+      "orbit_id": "APS-ORBIT-15",
       "realm_id": "APS-REALM-326",
       "realm_index": 326,
       "state_signature": "101000110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -5899,12 +6227,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-13",
+      "orbit_id": "APS-ORBIT-14",
       "realm_id": "APS-REALM-327",
       "realm_index": 327,
       "state_signature": "101000111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -5917,12 +6246,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-02",
+      "orbit_id": "APS-ORBIT-01",
       "realm_id": "APS-REALM-328",
       "realm_index": 328,
       "state_signature": "101001000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -5935,12 +6265,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-03",
+      "orbit_id": "APS-ORBIT-00",
       "realm_id": "APS-REALM-329",
       "realm_index": 329,
       "state_signature": "101001001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -5953,12 +6284,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-00",
+      "orbit_id": "APS-ORBIT-03",
       "realm_id": "APS-REALM-330",
       "realm_index": 330,
       "state_signature": "101001010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -5971,12 +6303,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-01",
+      "orbit_id": "APS-ORBIT-02",
       "realm_id": "APS-REALM-331",
       "realm_index": 331,
       "state_signature": "101001011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -5989,12 +6322,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-06",
+      "orbit_id": "APS-ORBIT-05",
       "realm_id": "APS-REALM-332",
       "realm_index": 332,
       "state_signature": "101001100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -6007,12 +6341,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-07",
+      "orbit_id": "APS-ORBIT-04",
       "realm_id": "APS-REALM-333",
       "realm_index": 333,
       "state_signature": "101001101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -6025,12 +6360,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-04",
+      "orbit_id": "APS-ORBIT-07",
       "realm_id": "APS-REALM-334",
       "realm_index": 334,
       "state_signature": "101001110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -6043,12 +6379,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-05",
+      "orbit_id": "APS-ORBIT-06",
       "realm_id": "APS-REALM-335",
       "realm_index": 335,
       "state_signature": "101001111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -6067,6 +6404,7 @@
       "state_signature": "101010000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -6085,6 +6423,7 @@
       "state_signature": "101010001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -6103,6 +6442,7 @@
       "state_signature": "101010010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -6121,6 +6461,7 @@
       "state_signature": "101010011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -6139,6 +6480,7 @@
       "state_signature": "101010100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -6157,6 +6499,7 @@
       "state_signature": "101010101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -6175,6 +6518,7 @@
       "state_signature": "101010110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -6193,6 +6537,7 @@
       "state_signature": "101010111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -6211,6 +6556,7 @@
       "state_signature": "101011000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -6229,6 +6575,7 @@
       "state_signature": "101011001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -6247,6 +6594,7 @@
       "state_signature": "101011010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -6265,6 +6613,7 @@
       "state_signature": "101011011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -6283,6 +6632,7 @@
       "state_signature": "101011100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -6301,6 +6651,7 @@
       "state_signature": "101011101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -6319,6 +6670,7 @@
       "state_signature": "101011110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -6337,6 +6689,7 @@
       "state_signature": "101011111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -6349,12 +6702,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-26",
+      "orbit_id": "APS-ORBIT-25",
       "realm_id": "APS-REALM-352",
       "realm_index": 352,
       "state_signature": "101100000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -6367,12 +6721,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-27",
+      "orbit_id": "APS-ORBIT-24",
       "realm_id": "APS-REALM-353",
       "realm_index": 353,
       "state_signature": "101100001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -6385,12 +6740,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-24",
+      "orbit_id": "APS-ORBIT-27",
       "realm_id": "APS-REALM-354",
       "realm_index": 354,
       "state_signature": "101100010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -6403,12 +6759,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-25",
+      "orbit_id": "APS-ORBIT-26",
       "realm_id": "APS-REALM-355",
       "realm_index": 355,
       "state_signature": "101100011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -6421,12 +6778,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-30",
+      "orbit_id": "APS-ORBIT-29",
       "realm_id": "APS-REALM-356",
       "realm_index": 356,
       "state_signature": "101100100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -6439,12 +6797,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-31",
+      "orbit_id": "APS-ORBIT-28",
       "realm_id": "APS-REALM-357",
       "realm_index": 357,
       "state_signature": "101100101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -6457,12 +6816,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-28",
+      "orbit_id": "APS-ORBIT-31",
       "realm_id": "APS-REALM-358",
       "realm_index": 358,
       "state_signature": "101100110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -6475,12 +6835,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-29",
+      "orbit_id": "APS-ORBIT-30",
       "realm_id": "APS-REALM-359",
       "realm_index": 359,
       "state_signature": "101100111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -6493,12 +6854,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-18",
+      "orbit_id": "APS-ORBIT-17",
       "realm_id": "APS-REALM-360",
       "realm_index": 360,
       "state_signature": "101101000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -6511,12 +6873,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-19",
+      "orbit_id": "APS-ORBIT-16",
       "realm_id": "APS-REALM-361",
       "realm_index": 361,
       "state_signature": "101101001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -6529,12 +6892,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-16",
+      "orbit_id": "APS-ORBIT-19",
       "realm_id": "APS-REALM-362",
       "realm_index": 362,
       "state_signature": "101101010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -6547,12 +6911,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-17",
+      "orbit_id": "APS-ORBIT-18",
       "realm_id": "APS-REALM-363",
       "realm_index": 363,
       "state_signature": "101101011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -6565,12 +6930,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-22",
+      "orbit_id": "APS-ORBIT-21",
       "realm_id": "APS-REALM-364",
       "realm_index": 364,
       "state_signature": "101101100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -6583,12 +6949,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-23",
+      "orbit_id": "APS-ORBIT-20",
       "realm_id": "APS-REALM-365",
       "realm_index": 365,
       "state_signature": "101101101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -6601,12 +6968,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-20",
+      "orbit_id": "APS-ORBIT-23",
       "realm_id": "APS-REALM-366",
       "realm_index": 366,
       "state_signature": "101101110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -6619,12 +6987,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-21",
+      "orbit_id": "APS-ORBIT-22",
       "realm_id": "APS-REALM-367",
       "realm_index": 367,
       "state_signature": "101101111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -6643,6 +7012,7 @@
       "state_signature": "101110000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -6661,6 +7031,7 @@
       "state_signature": "101110001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -6679,6 +7050,7 @@
       "state_signature": "101110010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -6697,6 +7069,7 @@
       "state_signature": "101110011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -6715,6 +7088,7 @@
       "state_signature": "101110100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -6733,6 +7107,7 @@
       "state_signature": "101110101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -6751,6 +7126,7 @@
       "state_signature": "101110110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -6769,6 +7145,7 @@
       "state_signature": "101110111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -6787,6 +7164,7 @@
       "state_signature": "101111000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -6805,6 +7183,7 @@
       "state_signature": "101111001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -6823,6 +7202,7 @@
       "state_signature": "101111010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -6841,6 +7221,7 @@
       "state_signature": "101111011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -6859,6 +7240,7 @@
       "state_signature": "101111100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -6877,6 +7259,7 @@
       "state_signature": "101111101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -6895,6 +7278,7 @@
       "state_signature": "101111110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -6913,6 +7297,7 @@
       "state_signature": "101111111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -6925,12 +7310,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-06",
+      "orbit_id": "APS-ORBIT-05",
       "realm_id": "APS-REALM-384",
       "realm_index": 384,
       "state_signature": "110000000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -6943,12 +7329,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-07",
+      "orbit_id": "APS-ORBIT-04",
       "realm_id": "APS-REALM-385",
       "realm_index": 385,
       "state_signature": "110000001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -6961,12 +7348,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-04",
+      "orbit_id": "APS-ORBIT-07",
       "realm_id": "APS-REALM-386",
       "realm_index": 386,
       "state_signature": "110000010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -6979,12 +7367,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-05",
+      "orbit_id": "APS-ORBIT-06",
       "realm_id": "APS-REALM-387",
       "realm_index": 387,
       "state_signature": "110000011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -6997,12 +7386,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-02",
+      "orbit_id": "APS-ORBIT-01",
       "realm_id": "APS-REALM-388",
       "realm_index": 388,
       "state_signature": "110000100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -7015,12 +7405,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-03",
+      "orbit_id": "APS-ORBIT-00",
       "realm_id": "APS-REALM-389",
       "realm_index": 389,
       "state_signature": "110000101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -7033,12 +7424,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-00",
+      "orbit_id": "APS-ORBIT-03",
       "realm_id": "APS-REALM-390",
       "realm_index": 390,
       "state_signature": "110000110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -7051,12 +7443,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-01",
+      "orbit_id": "APS-ORBIT-02",
       "realm_id": "APS-REALM-391",
       "realm_index": 391,
       "state_signature": "110000111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -7069,12 +7462,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-14",
+      "orbit_id": "APS-ORBIT-13",
       "realm_id": "APS-REALM-392",
       "realm_index": 392,
       "state_signature": "110001000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -7087,12 +7481,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-15",
+      "orbit_id": "APS-ORBIT-12",
       "realm_id": "APS-REALM-393",
       "realm_index": 393,
       "state_signature": "110001001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -7105,12 +7500,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-12",
+      "orbit_id": "APS-ORBIT-15",
       "realm_id": "APS-REALM-394",
       "realm_index": 394,
       "state_signature": "110001010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -7123,12 +7519,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-13",
+      "orbit_id": "APS-ORBIT-14",
       "realm_id": "APS-REALM-395",
       "realm_index": 395,
       "state_signature": "110001011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -7141,12 +7538,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-10",
+      "orbit_id": "APS-ORBIT-09",
       "realm_id": "APS-REALM-396",
       "realm_index": 396,
       "state_signature": "110001100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -7159,12 +7557,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-11",
+      "orbit_id": "APS-ORBIT-08",
       "realm_id": "APS-REALM-397",
       "realm_index": 397,
       "state_signature": "110001101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -7177,12 +7576,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-08",
+      "orbit_id": "APS-ORBIT-11",
       "realm_id": "APS-REALM-398",
       "realm_index": 398,
       "state_signature": "110001110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -7195,12 +7595,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-09",
+      "orbit_id": "APS-ORBIT-10",
       "realm_id": "APS-REALM-399",
       "realm_index": 399,
       "state_signature": "110001111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -7219,6 +7620,7 @@
       "state_signature": "110010000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -7237,6 +7639,7 @@
       "state_signature": "110010001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -7255,6 +7658,7 @@
       "state_signature": "110010010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -7273,6 +7677,7 @@
       "state_signature": "110010011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -7291,6 +7696,7 @@
       "state_signature": "110010100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -7309,6 +7715,7 @@
       "state_signature": "110010101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -7327,6 +7734,7 @@
       "state_signature": "110010110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -7345,6 +7753,7 @@
       "state_signature": "110010111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -7363,6 +7772,7 @@
       "state_signature": "110011000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -7381,6 +7791,7 @@
       "state_signature": "110011001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -7399,6 +7810,7 @@
       "state_signature": "110011010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -7417,6 +7829,7 @@
       "state_signature": "110011011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -7435,6 +7848,7 @@
       "state_signature": "110011100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -7453,6 +7867,7 @@
       "state_signature": "110011101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -7471,6 +7886,7 @@
       "state_signature": "110011110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -7489,6 +7905,7 @@
       "state_signature": "110011111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -7501,12 +7918,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-22",
+      "orbit_id": "APS-ORBIT-21",
       "realm_id": "APS-REALM-416",
       "realm_index": 416,
       "state_signature": "110100000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -7519,12 +7937,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-23",
+      "orbit_id": "APS-ORBIT-20",
       "realm_id": "APS-REALM-417",
       "realm_index": 417,
       "state_signature": "110100001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -7537,12 +7956,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-20",
+      "orbit_id": "APS-ORBIT-23",
       "realm_id": "APS-REALM-418",
       "realm_index": 418,
       "state_signature": "110100010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -7555,12 +7975,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-21",
+      "orbit_id": "APS-ORBIT-22",
       "realm_id": "APS-REALM-419",
       "realm_index": 419,
       "state_signature": "110100011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -7573,12 +7994,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-18",
+      "orbit_id": "APS-ORBIT-17",
       "realm_id": "APS-REALM-420",
       "realm_index": 420,
       "state_signature": "110100100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -7591,12 +8013,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-19",
+      "orbit_id": "APS-ORBIT-16",
       "realm_id": "APS-REALM-421",
       "realm_index": 421,
       "state_signature": "110100101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -7609,12 +8032,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-16",
+      "orbit_id": "APS-ORBIT-19",
       "realm_id": "APS-REALM-422",
       "realm_index": 422,
       "state_signature": "110100110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -7627,12 +8051,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-17",
+      "orbit_id": "APS-ORBIT-18",
       "realm_id": "APS-REALM-423",
       "realm_index": 423,
       "state_signature": "110100111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -7645,12 +8070,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-30",
+      "orbit_id": "APS-ORBIT-29",
       "realm_id": "APS-REALM-424",
       "realm_index": 424,
       "state_signature": "110101000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -7663,12 +8089,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-31",
+      "orbit_id": "APS-ORBIT-28",
       "realm_id": "APS-REALM-425",
       "realm_index": 425,
       "state_signature": "110101001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -7681,12 +8108,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-28",
+      "orbit_id": "APS-ORBIT-31",
       "realm_id": "APS-REALM-426",
       "realm_index": 426,
       "state_signature": "110101010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -7699,12 +8127,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-29",
+      "orbit_id": "APS-ORBIT-30",
       "realm_id": "APS-REALM-427",
       "realm_index": 427,
       "state_signature": "110101011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -7717,12 +8146,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-26",
+      "orbit_id": "APS-ORBIT-25",
       "realm_id": "APS-REALM-428",
       "realm_index": 428,
       "state_signature": "110101100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -7735,12 +8165,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-27",
+      "orbit_id": "APS-ORBIT-24",
       "realm_id": "APS-REALM-429",
       "realm_index": 429,
       "state_signature": "110101101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -7753,12 +8184,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-24",
+      "orbit_id": "APS-ORBIT-27",
       "realm_id": "APS-REALM-430",
       "realm_index": 430,
       "state_signature": "110101110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -7771,12 +8203,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-25",
+      "orbit_id": "APS-ORBIT-26",
       "realm_id": "APS-REALM-431",
       "realm_index": 431,
       "state_signature": "110101111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -7795,6 +8228,7 @@
       "state_signature": "110110000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -7813,6 +8247,7 @@
       "state_signature": "110110001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -7831,6 +8266,7 @@
       "state_signature": "110110010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -7849,6 +8285,7 @@
       "state_signature": "110110011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -7867,6 +8304,7 @@
       "state_signature": "110110100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -7885,6 +8323,7 @@
       "state_signature": "110110101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -7903,6 +8342,7 @@
       "state_signature": "110110110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -7921,6 +8361,7 @@
       "state_signature": "110110111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -7939,6 +8380,7 @@
       "state_signature": "110111000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -7957,6 +8399,7 @@
       "state_signature": "110111001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -7975,6 +8418,7 @@
       "state_signature": "110111010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -7993,6 +8437,7 @@
       "state_signature": "110111011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -8011,6 +8456,7 @@
       "state_signature": "110111100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -8029,6 +8475,7 @@
       "state_signature": "110111101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -8047,6 +8494,7 @@
       "state_signature": "110111110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -8065,6 +8513,7 @@
       "state_signature": "110111111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -8083,6 +8532,7 @@
       "state_signature": "111000000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -8101,6 +8551,7 @@
       "state_signature": "111000001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -8119,6 +8570,7 @@
       "state_signature": "111000010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -8137,6 +8589,7 @@
       "state_signature": "111000011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -8155,6 +8608,7 @@
       "state_signature": "111000100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -8173,6 +8627,7 @@
       "state_signature": "111000101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -8191,6 +8646,7 @@
       "state_signature": "111000110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -8209,6 +8665,7 @@
       "state_signature": "111000111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -8227,6 +8684,7 @@
       "state_signature": "111001000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -8245,6 +8703,7 @@
       "state_signature": "111001001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -8263,6 +8722,7 @@
       "state_signature": "111001010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -8281,6 +8741,7 @@
       "state_signature": "111001011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -8299,6 +8760,7 @@
       "state_signature": "111001100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -8317,6 +8779,7 @@
       "state_signature": "111001101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -8335,6 +8798,7 @@
       "state_signature": "111001110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -8353,6 +8817,7 @@
       "state_signature": "111001111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -8365,12 +8830,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-30",
+      "orbit_id": "APS-ORBIT-29",
       "realm_id": "APS-REALM-464",
       "realm_index": 464,
       "state_signature": "111010000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -8383,12 +8849,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-31",
+      "orbit_id": "APS-ORBIT-28",
       "realm_id": "APS-REALM-465",
       "realm_index": 465,
       "state_signature": "111010001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -8401,12 +8868,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-28",
+      "orbit_id": "APS-ORBIT-31",
       "realm_id": "APS-REALM-466",
       "realm_index": 466,
       "state_signature": "111010010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -8419,12 +8887,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-29",
+      "orbit_id": "APS-ORBIT-30",
       "realm_id": "APS-REALM-467",
       "realm_index": 467,
       "state_signature": "111010011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -8437,12 +8906,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-26",
+      "orbit_id": "APS-ORBIT-25",
       "realm_id": "APS-REALM-468",
       "realm_index": 468,
       "state_signature": "111010100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -8455,12 +8925,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-27",
+      "orbit_id": "APS-ORBIT-24",
       "realm_id": "APS-REALM-469",
       "realm_index": 469,
       "state_signature": "111010101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -8473,12 +8944,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-24",
+      "orbit_id": "APS-ORBIT-27",
       "realm_id": "APS-REALM-470",
       "realm_index": 470,
       "state_signature": "111010110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -8491,12 +8963,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-25",
+      "orbit_id": "APS-ORBIT-26",
       "realm_id": "APS-REALM-471",
       "realm_index": 471,
       "state_signature": "111010111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -8509,12 +8982,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-22",
+      "orbit_id": "APS-ORBIT-21",
       "realm_id": "APS-REALM-472",
       "realm_index": 472,
       "state_signature": "111011000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -8527,12 +9001,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-23",
+      "orbit_id": "APS-ORBIT-20",
       "realm_id": "APS-REALM-473",
       "realm_index": 473,
       "state_signature": "111011001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -8545,12 +9020,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-20",
+      "orbit_id": "APS-ORBIT-23",
       "realm_id": "APS-REALM-474",
       "realm_index": 474,
       "state_signature": "111011010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -8563,12 +9039,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-21",
+      "orbit_id": "APS-ORBIT-22",
       "realm_id": "APS-REALM-475",
       "realm_index": 475,
       "state_signature": "111011011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -8581,12 +9058,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-18",
+      "orbit_id": "APS-ORBIT-17",
       "realm_id": "APS-REALM-476",
       "realm_index": 476,
       "state_signature": "111011100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -8599,12 +9077,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-19",
+      "orbit_id": "APS-ORBIT-16",
       "realm_id": "APS-REALM-477",
       "realm_index": 477,
       "state_signature": "111011101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -8617,12 +9096,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-16",
+      "orbit_id": "APS-ORBIT-19",
       "realm_id": "APS-REALM-478",
       "realm_index": 478,
       "state_signature": "111011110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -8635,12 +9115,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-17",
+      "orbit_id": "APS-ORBIT-18",
       "realm_id": "APS-REALM-479",
       "realm_index": 479,
       "state_signature": "111011111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -8659,6 +9140,7 @@
       "state_signature": "111100000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -8677,6 +9159,7 @@
       "state_signature": "111100001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -8695,6 +9178,7 @@
       "state_signature": "111100010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -8713,6 +9197,7 @@
       "state_signature": "111100011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -8731,6 +9216,7 @@
       "state_signature": "111100100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -8749,6 +9235,7 @@
       "state_signature": "111100101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -8767,6 +9254,7 @@
       "state_signature": "111100110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -8785,6 +9273,7 @@
       "state_signature": "111100111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -8803,6 +9292,7 @@
       "state_signature": "111101000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -8821,6 +9311,7 @@
       "state_signature": "111101001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -8839,6 +9330,7 @@
       "state_signature": "111101010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -8857,6 +9349,7 @@
       "state_signature": "111101011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -8875,6 +9368,7 @@
       "state_signature": "111101100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -8893,6 +9387,7 @@
       "state_signature": "111101101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -8911,6 +9406,7 @@
       "state_signature": "111101110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -8929,6 +9425,7 @@
       "state_signature": "111101111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -8941,12 +9438,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-14",
+      "orbit_id": "APS-ORBIT-13",
       "realm_id": "APS-REALM-496",
       "realm_index": 496,
       "state_signature": "111110000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -8959,12 +9457,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-15",
+      "orbit_id": "APS-ORBIT-12",
       "realm_id": "APS-REALM-497",
       "realm_index": 497,
       "state_signature": "111110001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -8977,12 +9476,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-12",
+      "orbit_id": "APS-ORBIT-15",
       "realm_id": "APS-REALM-498",
       "realm_index": 498,
       "state_signature": "111110010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -8995,12 +9495,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-13",
+      "orbit_id": "APS-ORBIT-14",
       "realm_id": "APS-REALM-499",
       "realm_index": 499,
       "state_signature": "111110011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -9013,12 +9514,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-10",
+      "orbit_id": "APS-ORBIT-09",
       "realm_id": "APS-REALM-500",
       "realm_index": 500,
       "state_signature": "111110100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -9031,12 +9533,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-11",
+      "orbit_id": "APS-ORBIT-08",
       "realm_id": "APS-REALM-501",
       "realm_index": 501,
       "state_signature": "111110101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -9049,12 +9552,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-08",
+      "orbit_id": "APS-ORBIT-11",
       "realm_id": "APS-REALM-502",
       "realm_index": 502,
       "state_signature": "111110110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -9067,12 +9571,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-09",
+      "orbit_id": "APS-ORBIT-10",
       "realm_id": "APS-REALM-503",
       "realm_index": 503,
       "state_signature": "111110111"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -9085,12 +9590,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-06",
+      "orbit_id": "APS-ORBIT-05",
       "realm_id": "APS-REALM-504",
       "realm_index": 504,
       "state_signature": "111111000"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -9103,12 +9609,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-07",
+      "orbit_id": "APS-ORBIT-04",
       "realm_id": "APS-REALM-505",
       "realm_index": 505,
       "state_signature": "111111001"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -9121,12 +9628,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-04",
+      "orbit_id": "APS-ORBIT-07",
       "realm_id": "APS-REALM-506",
       "realm_index": 506,
       "state_signature": "111111010"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -9139,12 +9647,13 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-05",
+      "orbit_id": "APS-ORBIT-06",
       "realm_id": "APS-REALM-507",
       "realm_index": 507,
       "state_signature": "111111011"
     },
     {
+      "b7": 0,
       "b8": 0,
       "bits": [
         1,
@@ -9157,12 +9666,13 @@
         0,
         0
       ],
-      "orbit_id": "APS-ORBIT-02",
+      "orbit_id": "APS-ORBIT-01",
       "realm_id": "APS-REALM-508",
       "realm_index": 508,
       "state_signature": "111111100"
     },
     {
+      "b7": 0,
       "b8": 1,
       "bits": [
         1,
@@ -9175,12 +9685,13 @@
         0,
         1
       ],
-      "orbit_id": "APS-ORBIT-03",
+      "orbit_id": "APS-ORBIT-00",
       "realm_id": "APS-REALM-509",
       "realm_index": 509,
       "state_signature": "111111101"
     },
     {
+      "b7": 1,
       "b8": 0,
       "bits": [
         1,
@@ -9193,12 +9704,13 @@
         1,
         0
       ],
-      "orbit_id": "APS-ORBIT-00",
+      "orbit_id": "APS-ORBIT-03",
       "realm_id": "APS-REALM-510",
       "realm_index": 510,
       "state_signature": "111111110"
     },
     {
+      "b7": 1,
       "b8": 1,
       "bits": [
         1,
@@ -9211,11 +9723,11 @@
         1,
         1
       ],
-      "orbit_id": "APS-ORBIT-01",
+      "orbit_id": "APS-ORBIT-02",
       "realm_id": "APS-REALM-511",
       "realm_index": 511,
       "state_signature": "111111111"
     }
   ],
-  "version": "1.0"
+  "version": "2.0"
 }

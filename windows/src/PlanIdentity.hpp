@@ -10,7 +10,7 @@
 #include "SemanticHash.hpp"
 
 namespace ash::detail {
-inline constexpr std::string_view kPlanIdentityVersion = "aps-windows-plan-2";
+inline constexpr std::string_view kPlanIdentityVersion = "aps-windows-plan-3";
 
 inline bool nonblank(std::string_view value) {
     return value.find_first_not_of(" \t\r\n") != std::string_view::npos;
@@ -54,6 +54,7 @@ inline void plan_realm(std::string& out, std::string_view name, const RealmIdent
     plan_number(out, prefix + "realm_index", realm.realm_index);
     plan_field(out, prefix + "realm_id", realm.realm_id);
     plan_field(out, prefix + "orbit_id", realm.orbit_id);
+    plan_number(out, prefix + "b7", realm.b7);
     plan_number(out, prefix + "b8", realm.b8);
 }
 template<class T> inline void plan_optional(std::string& out, std::string_view name, const std::optional<T>& value) {
@@ -190,7 +191,7 @@ inline std::map<std::string, std::string, std::less<>> generation_metadata(
             {"profile_registry_version", "aps-windows-profiles-1.0"},
             {"naming_policy_id", request.naming_policy_id}, {"naming_registry_version", "aps-windows-naming-1.0"},
             {"emission_target_kind", request.emission_target_kind}, {"target_registry_version", "aps-windows-targets-1.0"},
-            {"codeword_registry_version", "aps-canonical-codewords-1.0"},
+            {"codeword_registry_version", "aps-canonical-codewords-2.0"},
             {"topology_registry_version", "aps-canonical-ternary-1.0"},
             {"axiom_predicate_version", "aps-canonical-five-axioms-1.0"},
             {"registry_version", inputs.target.registry_version}, {"runtime_hint", inputs.target.runtime_hint},
@@ -202,7 +203,7 @@ inline std::string role_projection(const GenerationRoleAssignment& role) {
 }
 inline bool same_realm(const RealmIdentity& a, const RealmIdentity& b) {
     return a.state_signature == b.state_signature && a.realm_index == b.realm_index &&
-           a.realm_id == b.realm_id && a.orbit_id == b.orbit_id && a.b8 == b.b8;
+           a.realm_id == b.realm_id && a.orbit_id == b.orbit_id && a.b7 == b.b7 && a.b8 == b.b8;
 }
 inline bool same_node(const TopologyNode& a, const TopologyNode& b) {
     return a.path == b.path && a.node_id == b.node_id && a.depth == b.depth &&

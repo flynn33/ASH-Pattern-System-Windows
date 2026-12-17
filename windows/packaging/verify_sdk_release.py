@@ -182,7 +182,7 @@ def asset_identity(assets):
 
 def native_record_evidence(path, runner_paths, completed, authority_cache):
     report = read_json(path)
-    expected_schemas = {name: digest(authority_cache / "schemas/1.0" / (name + ".schema.json"))
+    expected_schemas = {name: digest(authority_cache / "schemas/2.0" / (name + ".schema.json"))
                         for name in ("diagnostic-envelope", "containment-record", "safe-halt-record")}
     profiles = report.get("profiles", [])
     if (report.get("status") != "pass" or report.get("canonicalCommit") != PIN
@@ -260,7 +260,7 @@ class Qualification:
         if self.report["status"] != "pass":
             raise ValueError("Release metadata requires complete successful qualification")
         version = (self.repo / "VERSION").read_text(encoding="utf-8-sig").strip()
-        canonical_version = read_json(self.args.authority_cache / "conformance/1.0/manifest.json")["product_version"]
+        canonical_version = read_json(self.args.authority_cache / "conformance/2.0/manifest.json")["product_version"]
         profiles = [{"contractRole": name,
                      "profileId": read_json(contract_profile(self.args.profile_root, self.args.contract_root / (name + ".json")))["profileId"],
                      "sha256": digest(contract_profile(self.args.profile_root, self.args.contract_root / (name + ".json")))}
@@ -308,7 +308,9 @@ Toolchain: compiler {tools["compiler"]}, linker {tools["linker"]}, librarian {to
 
 The diagnostic root reference is weak, while leaves retain their owning parent ancestry. Record layouts and semantic diagnostic identities changed; clean rebuild and relink every consumer with one complete SDK. Meaningful notes and structured details participate in identity; occurrence metadata does not. Confirmed containment breaches enter terminal SAFE_HALT with a frozen diagnostic chain. Prevented unauthorized operations remain contained and retain their denial records. The new subject-based axiom API executes the five canonical predicates; compatibility helpers still accept caller-supplied conclusions.
 
-The complete planner records all seven canonical request fields, transformed realms, structural topology, roles, five-axiom diagnosis, warnings, artifact descriptions and registry provenance. Its explicit native identity format is `aps-windows-plan-2`; hashes from the earlier incomplete plan format change deliberately. The compatibility overload constructs a documented depth-zero request with unavailable measurements; emission validates the stored complete plan and returns traceable descriptors without file I/O.
+APS 2.0 holds the eighth bit (`b7`) fixed and allows the ninth (`b8`) to change. Eight codeword masks differ from APS 1.0. Preserve the original data and its version. Follow the SDK migration guide to map legacy masks and rebuild orbit IDs, transition targets and diagnostics from the correct source states.
+
+The complete planner records all seven canonical request fields, transformed realms, structural topology, roles, five-axiom diagnosis, warnings, artifact descriptions and registry provenance. Its `aps-windows-plan-3` identity binds both low-order bits. Regenerate earlier plans and their hashes. The compatibility overload constructs a documented depth-zero request with unavailable measurements; emission validates the stored complete plan and returns traceable descriptors without file I/O.
 
 Development diagnostics and the minimal Release backend are separately compiled. Support capture/export is caller-owned and explicit, with paired JSON/Markdown verification, privacy filters, bounds, and failure checks. The SDK adds no runtime third-party framework or authority-repository dependency.
 
@@ -407,7 +409,7 @@ Both ZIPs include curated headers, the architecture-specific ash-core.lib, reloc
         bindings = authority_bindings(self.repo)
         if (bindings["realizationProfiles"]["sourceCommit"] != a.profile_commit
                 or bindings["realizationProfiles"]["profiles"] != actual_profiles
-                or bindings["canonical"]["version"] != read_json(a.authority_cache / "conformance/1.0/manifest.json")["product_version"]):
+                or bindings["canonical"]["version"] != read_json(a.authority_cache / "conformance/2.0/manifest.json")["product_version"]):
             raise ValueError("Actual qualification inputs differ from the declared immutable authority bindings")
         self.report["authorityBindings"] = bindings
         prior = None

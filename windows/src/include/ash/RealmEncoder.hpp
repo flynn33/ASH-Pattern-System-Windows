@@ -44,6 +44,7 @@ struct RealmIdentity {
     std::uint16_t realm_index{0};
     std::string realm_id;
     std::string orbit_id;
+    bool b7{false};
     bool b8{false};
 };
 

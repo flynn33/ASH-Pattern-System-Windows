@@ -22,6 +22,7 @@ using namespace ash;
 namespace cf = canonical_fixture;
 namespace {
 std::set<std::string> completed_cases;
+std::set<std::string> completed_vectors;
 Bit9State parse(std::string_view signature) {
     auto result = StateModel{}.normalize_input(signature);
     if (!result.state) throw ash::test::AssertionError("Expected fixture is not a well-formed state");
@@ -58,6 +59,7 @@ template<class A, class B> bool vector_equal(const char* id, const char* field, 
     return false;
 }
 void evidence(const char* id, std::string_view actual, std::string_view expected) {
+    ASSERT_TRUE(completed_vectors.insert(id).second);
     std::printf("[VECTOR PASS] %s expected=%.*s actual=%.*s\n", id, static_cast<int>(expected.size()), expected.data(), static_cast<int>(actual.size()), actual.data());
 }
 template<class E, std::size_t N> E named(std::string_view value, const char* const (&names)[N]) {
@@ -80,6 +82,7 @@ CONFORMANCE_CASE(canonical_category_1_all_states_codewords_and_generator_closure
         ASSERT_TRUE(vector_equal(row.id, "realm", encoded.realm_id, std::string(row.realm)));
         ASSERT_TRUE(vector_equal(row.id, "orbit", encoded.orbit_id, std::string(row.orbit)));
         ASSERT_TRUE(vector_equal(row.id, "index", encoded.realm_index, row.index));
+        ASSERT_TRUE(vector_equal(row.id, "b7", encoded.b7, row.b7));
         ASSERT_TRUE(vector_equal(row.id, "b8", encoded.b8, row.b8));
         ASSERT_EQ(normalized.state, state);
         ASSERT_EQ(states.normalize(state).state, normalized.state);
@@ -107,7 +110,7 @@ CONFORMANCE_CASE(canonical_category_1_all_states_codewords_and_generator_closure
         ASSERT_TRUE(vector_equal(row.id, "is_identity", codeword.none(), row.identity));
         ASSERT_TRUE(generated.contains(to_int(codeword)));
         ASSERT_EQ(codeword.count() % 4, std::size_t{0});
-        ASSERT_FALSE(b8(codeword));
+        ASSERT_FALSE(b7(codeword));
         ASSERT_EQ("APS-CW-" + std::string(row.rank < 10 ? "0" : "") + std::to_string(row.rank), std::string(row.codeword_id));
         for (std::size_t i = 0; i < 9; ++i) ASSERT_EQ(codeword.test(i), row.signature[i] == '1');
         for (const auto& other : kCanonicalCodewords) ASSERT_TRUE(is_canonical_codeword(codeword ^ other));
@@ -131,6 +134,9 @@ CONFORMANCE_CASE(canonical_category_1_and_5_all_transforms_realms_and_reachabili
         ASSERT_EQ(identities[row.target].realm_id, std::string(row.target_realm));
         ASSERT_EQ(identities[row.source].orbit_id, std::string(row.source_orbit));
         ASSERT_EQ(identities[row.target].orbit_id, std::string(row.target_orbit));
+        ASSERT_EQ(b7(from_int(row.source)), row.source_b7);
+        ASSERT_EQ(b7(result.state), row.target_b7);
+        ASSERT_EQ(row.source_b7, row.target_b7);
         ASSERT_EQ(b8(from_int(row.source)), row.source_b8);
         ASSERT_EQ(b8(result.state), row.target_b8);
         ASSERT_TRUE(Diagnostics{}.validate_chain(*result.diagnostic));
@@ -232,13 +238,23 @@ CONFORMANCE_CASE(canonical_category_5_topology_all_node_fields) {
 
 CONFORMANCE_CASE(canonical_category_1_operational_assessment_all_golden_scenarios) {
     StateModel states;
+    constexpr const char* modes[]{"NORMAL", "CONTAINED", "FAILED", "SAFE_HALT"};
+    constexpr const char* categories[]{"NO_ACTION", "TARGET_RESOLUTION_REQUIRED", "APPLY_CORRECTION",
+        "FALLBACK_REQUIRED", "CONTAINMENT_ACTIVE", "EXTERNAL_ESCALATION_REQUIRED", "TERMINAL_NO_RECOVERY"};
     for (const auto& row : cf::assessments) {
         std::vector<Bit9State> stable;
         for (std::size_t i = 0; i < row.stable_count; ++i) stable.push_back(parse(row.stable[i]));
         auto context = context_for(std::move(stable));
-        const auto result = states.assess_state(row.candidate, row.context_present ? &context : nullptr);
+        const auto mode = std::string_view(row.runtime) == "UNKNOWN"
+            ? static_cast<RuntimeMode>(255) : named<RuntimeMode>(row.runtime, modes);
+        const auto result = states.assess_state(row.candidate, row.context_present ? &context : nullptr, mode);
         ASSERT_TRUE(vector_equal(row.id, "blocked", result.blocked, row.blocked));
+        ASSERT_EQ(result.state_class.has_value(), *row.state_class != '\0');
         if (*row.state_class) ASSERT_TRUE(vector_equal(row.id, "state_class", std::string(class_name(*result.state_class)), std::string(row.state_class)));
+        if (*row.category) {
+            ASSERT_TRUE(result.state_class.has_value());
+            ASSERT_EQ(states.classify_recoverability(*result.state_class), named<RecoveryCategory>(row.category, categories));
+        }
         if (*row.codeword_id) {
             ASSERT_TRUE(result.correction_codeword_id.has_value());
             const auto index = *result.correction_codeword_id;
@@ -409,32 +425,52 @@ CONFORMANCE_CASE(canonical_category_3_axiom_golden_scenarios) {
 
 namespace {
 std::shared_ptr<DiagnosticEnvelope> execute_diagnostic_fixture(const cf::DiagnosticRow& row,
-    std::shared_ptr<DiagnosticEnvelope> previous = {}) {
+    const std::shared_ptr<DiagnosticEnvelope>& previous, std::string& serialized) {
     DiagnosticEnvelopeBuilder builder;
     builder.kind(row.kind).severity(row.severity).stage(row.stage).disposition(row.disposition)
         .subject(row.subject).summary(row.summary).details(row.details).occurrence_metadata(row.occurrence);
     for (const auto& rule : row.rules) builder.rule_id(rule);
     for (const auto& note : row.notes) builder.note(note);
     auto result = row.child ? builder.parent(previous).build_child() : builder.build_root();
-    const auto serialized = Diagnostics{}.serialize_record(*result);
+    serialized = Diagnostics{}.serialize_record(*result);
     ASSERT_TRUE(vector_equal(row.id, "complete_diagnostic_record", serialized, std::string(row.expected_record)));
     ASSERT_TRUE(Diagnostics{}.validate_chain(*result));
     if (row.same_identity) {
         ASSERT_TRUE(previous != nullptr);
         ASSERT_EQ(result->diagnostic_id, previous->diagnostic_id);
     }
-    evidence(row.id, serialized, row.expected_record);
     return result;
 }
 }
 
 CONFORMANCE_CASE(canonical_category_3_diagnostic_literal_corpus_comparison) {
-    for (const auto& row : cf::diagnostics) (void)execute_diagnostic_fixture(row);
+    for (const auto& row : cf::diagnostics) {
+        std::string serialized;
+        (void)execute_diagnostic_fixture(row, {}, serialized);
+        evidence(row.id, serialized, row.expected_record);
+    }
 }
 
 CONFORMANCE_CASE(canonical_category_3_complete_diagnostic_chains_and_occurrence_identity) {
-    std::shared_ptr<DiagnosticEnvelope> previous;
-    for (const auto& row : cf::diagnostic_chains) previous = execute_diagnostic_fixture(row, previous);
+    // The fixture flattens each chain into records. Report the vector once
+    // after validating every record and its relationship to the previous one.
+    for (std::size_t i = 0; i < std::size(cf::diagnostic_chains);) {
+        const auto id = cf::diagnostic_chains[i].id;
+        std::shared_ptr<DiagnosticEnvelope> previous;
+        std::string actual = "[", expected = "[";
+        do {
+            const auto& row = cf::diagnostic_chains[i++];
+            std::string serialized;
+            if (previous) {
+                actual += ',';
+                expected += ',';
+            }
+            previous = execute_diagnostic_fixture(row, previous, serialized);
+            actual += serialized;
+            expected += row.expected_record;
+        } while (i < std::size(cf::diagnostic_chains) && std::string_view(cf::diagnostic_chains[i].id) == id);
+        evidence(id, actual + "]", expected + "]");
+    }
 }
 
 CONFORMANCE_CASE(canonical_category_3_five_subject_axiom_predicates_are_executed) {
@@ -588,6 +624,10 @@ CONFORMANCE_CASE(canonical_invariant_planner_has_no_filesystem_effect_and_plan_i
         ASSERT_EQ(emitted.artifacts[i].kind, std::string("descriptor"));
         ASSERT_EQ(emitted.artifacts[i].plan_element_reference, "artifact_descriptions[" + std::to_string(i) + "]");
     }
+}
+
+TEST_CASE(all_pinned_vectors_have_one_result) {
+    ASSERT_EQ(completed_vectors.size(), cf::vector_count);
 }
 
 int main() {

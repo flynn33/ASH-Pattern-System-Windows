@@ -3,7 +3,7 @@
 // Definitions of the canonical 16-element codeword set C ⊂ F2^9.
 //
 // Canonical source of truth:
-//   specs/core/codeword-set.pseudo.md on main — § Exhaustive enumeration
+//   specs/core/codeword-set.pseudo.md in APS 2.0 — § Exhaustive enumeration
 //
 // The 16 codewords below are transcribed literally from the canonical
 // specification. They are a [9, 4, 4] doubly-even linear code with
@@ -44,21 +44,21 @@ Codeword cw(bool v0, bool v1, bool v2, bool v3,
 const std::array<Codeword, kCodewordCount> kCanonicalCodewords{
     //   b0 b1 b2 b3 b4 b5 b6 b7 b8   index weight (from spec)
     cw(  0, 0, 0, 0, 0, 0, 0, 0, 0),  //  0   0
-    cw(  0, 0, 0, 0, 1, 1, 1, 1, 0),  //  1   4
-    cw(  0, 0, 1, 1, 0, 0, 1, 1, 0),  //  2   4
+    cw(  0, 0, 0, 0, 1, 1, 1, 0, 1),  //  1   4
+    cw(  0, 0, 1, 1, 0, 0, 1, 0, 1),  //  2   4
     cw(  0, 0, 1, 1, 1, 1, 0, 0, 0),  //  3   4
-    cw(  0, 1, 0, 1, 0, 1, 0, 1, 0),  //  4   4
+    cw(  0, 1, 0, 1, 0, 1, 0, 0, 1),  //  4   4
     cw(  0, 1, 0, 1, 1, 0, 1, 0, 0),  //  5   4
     cw(  0, 1, 1, 0, 0, 1, 1, 0, 0),  //  6   4
-    cw(  0, 1, 1, 0, 1, 0, 0, 1, 0),  //  7   4
+    cw(  0, 1, 1, 0, 1, 0, 0, 0, 1),  //  7   4
     cw(  1, 0, 0, 1, 0, 1, 1, 0, 0),  //  8   4
-    cw(  1, 0, 0, 1, 1, 0, 0, 1, 0),  //  9   4
-    cw(  1, 0, 1, 0, 0, 1, 0, 1, 0),  // 10   4
+    cw(  1, 0, 0, 1, 1, 0, 0, 0, 1),  //  9   4
+    cw(  1, 0, 1, 0, 0, 1, 0, 0, 1),  // 10   4
     cw(  1, 0, 1, 0, 1, 0, 1, 0, 0),  // 11   4
-    cw(  1, 1, 0, 0, 0, 0, 1, 1, 0),  // 12   4
+    cw(  1, 1, 0, 0, 0, 0, 1, 0, 1),  // 12   4
     cw(  1, 1, 0, 0, 1, 1, 0, 0, 0),  // 13   4
     cw(  1, 1, 1, 1, 0, 0, 0, 0, 0),  // 14   4
-    cw(  1, 1, 1, 1, 1, 1, 1, 1, 0),  // 15   8
+    cw(  1, 1, 1, 1, 1, 1, 1, 0, 1),  // 15   8
 };
 
 const std::array<Codeword, kCodewordGeneratorCount> kCodewordGenerators{
@@ -66,7 +66,7 @@ const std::array<Codeword, kCodewordGeneratorCount> kCodewordGenerators{
     cw(  1, 1, 1, 1, 0, 0, 0, 0, 0),  // g1
     cw(  1, 1, 0, 0, 1, 1, 0, 0, 0),  // g2
     cw(  1, 0, 1, 0, 1, 0, 1, 0, 0),  // g3
-    cw(  1, 0, 0, 1, 1, 0, 0, 1, 0),  // g4
+    cw(  1, 0, 0, 1, 1, 0, 0, 0, 1),  // g4
 };
 // clang-format on
 
@@ -77,6 +77,21 @@ bool is_canonical_codeword(const Codeword& c) noexcept {
         }
     }
     return false;
+}
+
+std::optional<Codeword> migrate_codeword_to_v2(
+    const Codeword& mask, std::string_view source_version) noexcept {
+    Codeword current = mask;
+    if (source_version == "1.0") {
+        // The permutation maps the entire 1.0 registry bijectively onto
+        // 2.0, so membership after the swap also validates the input.
+        current.set(7, b8(mask));
+        current.set(8, b7(mask));
+    } else if (source_version != kCodewordRegistryVersion) {
+        return std::nullopt;
+    }
+    if (!is_canonical_codeword(current)) return std::nullopt;
+    return current;
 }
 
 bool canonical_set_contains_zero() noexcept {

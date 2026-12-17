@@ -54,6 +54,7 @@ RealmEncodingResult RealmEncoder::encode_realm_identity(const Bit9State& state) 
     identity.realm_index = to_int(state);
     identity.realm_id = canonical_realm_id(state);
     identity.orbit_id = canonical_orbit_id(state);
+    identity.b7 = b7(state);
     identity.b8 = b8(state);
 
     auto diagnostic =
@@ -66,7 +67,7 @@ RealmEncodingResult RealmEncoder::encode_realm_identity(const Bit9State& state) 
             .rule_id(rule_ids::kRealm001)
             .summary("Encoded canonical realm identity")
             .note("Realm ID, orbit ID, realm index, and state signature use "
-                  "the APS 1.0 canonical b0-as-most-significant bit order.")
+                  "the APS 2.0 canonical b0-as-most-significant bit order.")
             .build_root();
 
     return RealmEncodingResult{std::move(identity), std::move(diagnostic)};

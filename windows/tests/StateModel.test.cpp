@@ -193,6 +193,18 @@ TEST_CASE(operational_context_controls_stability_targets_and_terminal_precedence
     ASSERT_FALSE(blocked.state_class.has_value());
 }
 
+TEST_CASE(operational_context_rejects_legacy_registries) {
+    StateModel model;
+    auto context = explicit_context({from_int(0)});
+    ASSERT_EQ(context.codeword_registry_version, std::string("2.0"));
+    ASSERT_EQ(context.fallback_policy_instance.registry_version, std::string("2.0"));
+    context.codeword_registry_version = "1.0";
+    ASSERT_TRUE(model.assess_state(from_int(0), context).blocked);
+    context = explicit_context({from_int(0)});
+    context.fallback_policy_instance.registry_version = "1.0";
+    ASSERT_TRUE(model.assess_state(from_int(0), context).blocked);
+}
+
 TEST_CASE(operational_context_rejects_missing_policies_and_unsafe_restrictions) {
     StateModel model;
     auto context = explicit_context({from_int(0)});

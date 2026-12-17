@@ -40,7 +40,7 @@ std::string trigger_name(SafeHaltTrigger trigger) {
 OperationalContext built_in_context() {
     OperationalContext context;
     context.context_id = "aps-windows-built-in-codeword-context";
-    context.context_version = "1.0";
+    context.context_version = "2.0";
     context.allowed_stable_states.assign(kCanonicalCodewords.begin(), kCanonicalCodewords.end());
     context.fallback_policy_instance.instance_id = "built-in-no-replacement";
     context.fallback_policy_instance.policy_id = "FALLBACK-STATE-999";
@@ -279,7 +279,7 @@ FallbackResult RecoveryEngine::select_fallback(const StateAssessment& assessment
             !(correction_failed_ && (assessment.state_class == SystemStateClass::CORRECTABLE || assessment.state_class == SystemStateClass::UNSTABLE))) ||
         !state_model_->validate_context(context) || assessment.operational_context_id != context.context_id ||
         instance.instance_id != context.fallback_policy_instance.instance_id || instance.policy_id != context.fallback_policy_instance.policy_id ||
-        instance.registry_version != "1.0" || !instance.available) return escalate("Fallback policy instance invalid or unavailable");
+        instance.registry_version != kFallbackRegistryVersion || !instance.available) return escalate("Fallback policy instance invalid or unavailable");
     if (instance.policy_id == "FALLBACK-STATE-999") return escalate("Canonical policy FALLBACK-STATE-999 selects containment without replacement");
     if (instance.policy_id != "FALLBACK-STATE-001" && instance.policy_id != "FALLBACK-STATE-002") return escalate("Unknown canonical policy identifier");
     if (!context.propagation_risk_permits_mutation) return escalate("Propagation risk policy does not permit fallback replacement");

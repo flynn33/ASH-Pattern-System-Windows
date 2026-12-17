@@ -167,10 +167,10 @@ InputNormalizationResult StateModel::normalize_input(std::string_view candidate)
 
 bool StateModel::validate_context(const OperationalContext& context) const noexcept {
     if (context.context_id.empty() || context.context_version.empty() || context.allowed_stable_states.empty() ||
-        context.codeword_registry_version != "1.0" || !context.propagation_risk_policy_defined ||
+        context.codeword_registry_version != kCodewordRegistryVersion || !context.propagation_risk_policy_defined ||
         !context.containment_policy_defined || !context.halt_policy_defined || context.restricted_operations.empty()) return false;
     const auto& instance = context.fallback_policy_instance;
-    if (instance.instance_id.empty() || instance.registry_version != "1.0" ||
+    if (instance.instance_id.empty() || instance.registry_version != kFallbackRegistryVersion ||
         (instance.policy_id != "FALLBACK-STATE-001" && instance.policy_id != "FALLBACK-STATE-002" && instance.policy_id != "FALLBACK-STATE-999")) return false;
     if (context.preferred_state && std::find(context.allowed_stable_states.begin(), context.allowed_stable_states.end(), *context.preferred_state) == context.allowed_stable_states.end()) return false;
     for (std::size_t i = 0; i < context.allowed_stable_states.size(); ++i)

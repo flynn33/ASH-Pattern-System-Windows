@@ -21,7 +21,7 @@ EmissionResult ArtifactEmitter::materialize_plan(const GenerationPlan& plan,
             .stage(Stage::EMIT).disposition(Disposition::BLOCKED)
             .subject("ArtifactEmitter::materialize_plan").rule_id(rule_ids::kEmission002)
             .summary("Incomplete, altered, or incompatible generation plan blocked")
-            .note("No descriptors were emitted. The supplied plan must contain consistent request, realm, topology, role, axiom, artifact, warning and metadata records, a matching aps-windows-plan-2 identity, and a compatible target class.")
+            .note("No descriptors were emitted. The supplied plan must contain consistent request, realm, topology, role, axiom, artifact, warning and metadata records, a matching aps-windows-plan-3 identity, and a compatible target class.")
             .build_root();
         return {{}, std::move(diagnostic)};
     }

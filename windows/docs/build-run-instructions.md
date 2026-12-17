@@ -2,16 +2,27 @@
 
 Source verification uses Visual Studio 2022/MSBuild v143 with x64 and ARM64 C++ tools, a Windows SDK for both targets, Python 3, and PowerShell 5.1 or 7. These are development prerequisites; Python, Git and policy/canonical checkouts are not SDK runtime dependencies. The wrapper discovers actual installed tools and records resolved versions.
 
-Acquire the pinned resources explicitly outside the source checkout:
+## Validate the 2.0 resources
+
+From the Windows product root, set `$PinnedCanonicalCheckout` to the pinned APS source. Use a fresh external directory for `$AuthorityCache` and external file paths for both reports. The repository and commit are required positional arguments to the Python fetcher.
 
 ```powershell
-python .\windows\packaging\fetch-canonical-data.py --output $AuthorityCache --source-root $PinnedCanonicalCheckout --report $AcquisitionReport
+python .\windows\packaging\fetch-canonical-data.py flynn33/ASH-Pattern-System 2587931f761f08049f43dbc004faf7b747d1976d --output $AuthorityCache --source-root $PinnedCanonicalCheckout --report $AcquisitionReport
+python .\windows\packaging\run-canonical-conformance.py --authority-cache $AuthorityCache --report $ResourceReport
+```
+
+Alternatively, the PowerShell wrapper reads the repository and commit from `sdk-authority-bindings.json`. Choose one acquisition method per cache.
+
+```powershell
+.\windows\packaging\fetch-canonical-data.ps1 -Output $AuthorityCache -SourceRoot $PinnedCanonicalCheckout -Report $AcquisitionReport
 python .\windows\packaging\run-canonical-conformance.py --authority-cache $AuthorityCache --report $ResourceReport
 ```
 
 The source checkout must match the [immutable authority](../CANONICAL-DEFERENCE.md). Acquisition also supports explicitly selected pinned network retrieval when no checkout is supplied. Completed cache validation and later qualification are offline. Missing, incomplete or changed resources fail before fixture generation.
 
-From the product root, select external build/evidence locations:
+## Build and test development source
+
+Choose external paths for the build and the test report.
 
 ```powershell
 .\windows\build\build.ps1 -Configuration Release -Platform x64 -BuildRoot $BuildRoot -AuthorityCache $AuthorityCache -Rebuild
@@ -22,7 +33,9 @@ Repeat for Debug and ARM64. `-Clean` performs only Clean and rejects `-Test` or 
 
 Build metadata binds libraries/tests to commit, dirty state, exact source snapshot, generated identity, evaluated per-item settings and compiler/linker/librarian/SDK versions. Editing source during compilation invalidates completed-build metadata. Final packaging requires the exact clean built commit, passing native conformance and Release composition/dependency inspection.
 
-The complete host-local entry point is:
+## Release candidates only
+
+SDK `2.0.0-dev.1` supports source validation. Release packaging requires an explicit release candidate. No packages, physical-device qualification or release evidence are available for this development version. For an eligible candidate, start the host checks from the product root.
 
 ```powershell
 .\windows\packaging\verify-sdk-release.ps1 `

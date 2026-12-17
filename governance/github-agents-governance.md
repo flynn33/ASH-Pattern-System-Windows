@@ -2,22 +2,20 @@
 
 ## Windows repository role
 
-This document describes the actual attribution sentinel in the Windows native
-implementation and static SDK repository. The workflow inventory under
-`.github/workflows/` currently contains
-[no-ai-attribution.yml](../.github/workflows/no-ai-attribution.yml); its checker is
-[no_attribution_check.py](../.github/scripts/no_attribution_check.py).
+The Windows SDK retains the [attribution checker](../.github/scripts/no_attribution_check.py).
+This source revision contains no hosted workflow. The invocation details
+below describe the earlier integration.
 Native source, MSBuild projects, tests and SDK packaging belong in this product.
 
 The immutable external semantic authority is
-[APS 1.0.0-rc.3 at 50d7e5a](https://github.com/flynn33/ASH-Pattern-System/tree/50d7e5ab88932a4a967ffc2c83bd18fae45b73c8).
+[APS 2.0.0-dev.1 at 2587931](https://github.com/flynn33/ASH-Pattern-System/tree/2587931f761f08049f43dbc004faf7b747d1976d).
 Engineering policy remains `0.7.0` at
 `8dd6e75a06336491b249fac3577db75458db8c13`; the separate realization-profile catalog
 is `0.7.2` at `82049af6b10d4dc21d24fb9c67f1b93155e4b7e3`.
 See [repository governance](repository-governance.md) and the
 [exact bindings](../windows/packaging/sdk-authority-bindings.json).
 
-Upstream [canonical governance](https://github.com/flynn33/ASH-Pattern-System/blob/50d7e5ab88932a4a967ffc2c83bd18fae45b73c8/governance/github-agents-governance.md)
+Upstream [canonical governance](https://github.com/flynn33/ASH-Pattern-System/blob/2587931f761f08049f43dbc004faf7b747d1976d/governance/github-agents-governance.md)
 documents the external specification repository's checks. Its alignment,
 semantic-integrity, math and downstream-conformance workflows are not local
 Windows workflows. This product's sentinel neither owns canonical truth nor
@@ -25,9 +23,9 @@ implements those external checks.
 
 ## Attribution sentinel
 
-The workflow runs on branch and tag pushes and pull requests. It uses read-only
+The former workflow ran on branch and tag pushes and pull requests. It used read-only
 contents permission, pinned checkout/Python setup actions, full Git history and
-checkout without persisted credentials, then invokes the checker with the event
+checkout without persisted credentials, then invoked the checker with the event
 name/path and Git ref/SHA.
 
 The checker selects the actual event commits: pull-request base-to-head range,
@@ -38,7 +36,7 @@ and ref/head mismatches reject. Annotated tag metadata is checked separately.
 Checks cover prohibited attribution markers in the ref name, changed paths,
 commit authors/committers/message bodies, annotated tag metadata and readable
 changed-file content. Rename/copy records include both paths. The two explicit
-grandfathered paths are the existing workflow and historical coding handoff;
+grandfathered paths are the former workflow and historical coding handoff;
 that path-name exemption does not disable content checks. Binary content is
 skipped by this text check.
 

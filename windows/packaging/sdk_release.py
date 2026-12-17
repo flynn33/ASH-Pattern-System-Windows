@@ -13,7 +13,7 @@ import sys
 import tempfile
 import zipfile
 
-from canonical_resources import PIN, safe_relative, validate_cache
+from canonical_resources import CANONICAL_VERSION, PIN, REPOSITORY, safe_relative, validate_cache
 
 RELEASE_SETTINGS = {"runtimeLibrary": "/MT", "languageStandard": "C++20",
                     "wholeProgramOptimization": False, "debugInformationFormat": "/Z7"}
@@ -70,11 +70,12 @@ def authority_bindings(repo: Path) -> dict:
     canonical = bindings["canonical"]
     policy = bindings["engineeringPolicy"]
     profiles = bindings["realizationProfiles"]
-    if (canonical != {"repository": "flynn33/ASH-Pattern-System", "version": "1.0.0-rc.3", "sourceCommit": PIN}
+    if (canonical != {"repository": REPOSITORY, "version": CANONICAL_VERSION, "sourceCommit": PIN}
             or policy != {"repository": "flynn33/raven-forge-development", "version": "0.7.0", "sourceCommit": POLICY_PIN}
             or profiles["repository"] != "flynn33/raven-forge-development" or profiles["version"] != "0.7.2"
             or not re.fullmatch(r"[0-9a-f]{40}", profiles["sourceCommit"])):
         raise ValueError("Invalid or mismatched immutable authority bindings")
+    # The policy catalog retains its own profile IDs independently of the APS data pin.
     expected_ids = {"producer-canonical": "rfd.aps.canonical.1.0.0-rc.3",
                     "consumer-canonical": "rfd.aps.canonical.1.0.0-rc.3",
                     "consumer-windows": "rfd.aps.windows.b1c05f1"}
@@ -189,6 +190,8 @@ def inspect_archive(archive: Path, repo: Path) -> dict:
                 or manifest.get("configuration") != "Release" or manifest.get("sourceDirty") is not False
                 or manifest.get("canonicalCommit") != PIN or manifest.get("diagnosticsProfile") != "Release"
                 or manifest.get("libraryTarget") != "ash-core" or manifest.get("libraryArtifact") != "ash-core.lib"
+                or manifest.get("semanticRegistryVersion") != "aps-windows-1.0"
+                or manifest.get("canonicalDiagnosticSchemaVersion") != "2.0"
                 or manifest.get("diagnosticExportSchemaVersion") != "1.0"
                 or any(manifest.get("settings", {}).get(key) != value for key, value in RELEASE_SETTINGS.items())
                 or manifest.get("settings", {}).get("wholeProgramOptimization") is not False):
@@ -393,7 +396,8 @@ def package(args) -> dict:
                     "sourceCommit": metadata["sourceCommit"], "sourceDirty": False,
                     "canonicalVersion": bindings["canonical"]["version"], "canonicalCommit": PIN,
                     "authorityBindings": bindings,
-                    "semanticRegistryVersion": "aps-windows-1.0", "diagnosticExportSchemaVersion": "1.0",
+                    "semanticRegistryVersion": "aps-windows-1.0", "canonicalDiagnosticSchemaVersion": "2.0",
+                    "diagnosticExportSchemaVersion": "1.0",  # Independent support bundle format.
                     "platform": args.platform, "configuration": "Release", "libraryTarget": "ash-core",
                     "libraryArtifact": "ash-core.lib", "diagnosticsProfile": "Release", "settings": metadata["settings"],
                     "toolchain": metadata["toolchain"], "signingStatus": "unsigned",

@@ -1,5 +1,7 @@
 # Canonical and support diagnostics
 
+The canonical diagnostic schema is `2.0`. Support JSON and Markdown exports retain their independent `1.0` schema. Recreate affected diagnostics from migrated inputs and retain the old evidence separately.
+
 Canonical `DiagnosticEnvelope` chains describe semantic results. Records require meaningful explanatory notes, a structured `details` object and nullable `occurrence_metadata`. The canonical semantic digest covers exactly diagnostic kind, disposition, rules, severity, stage, subject, summary, notes and details under compact sorted UTF-8 JSON. `APS-DIAG-` plus the first 24 uppercase SHA256 characters identifies those facts; schema, chain placement, sequence and occurrence metadata are outside that digest. Invalid vocabulary, malformed ancestry and stale identities reject.
 
 `RecoveryEngine::containment_record()` and `safe_halt_record()` expose typed projections with original/action diagnostics, the complete causal chain, typed trigger and action-specific metadata. `Diagnostics::serialize_transport` overloads export the complete canonical containment/halt transports. UTC `containment_time` and `halt_time` describe this engine's entry/adoption and do not affect semantic identity. A prevented contained operation remains blocked audit evidence. A caller-confirmed breach enters frozen terminal halt; later engine calls return the same terminal diagnostic.

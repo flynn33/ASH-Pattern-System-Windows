@@ -2,7 +2,7 @@
 
 Diagnostics are represented by `ash::DiagnosticEnvelope` and constructed through `ash::DiagnosticEnvelopeBuilder`.
 
-Current comparisons use canonical APS `1.0.0-rc.3` at `50d7e5ab88932a4a967ffc2c83bd18fae45b73c8` with the separate bindings in [canonical deference](../CANONICAL-DEFERENCE.md). Rc.3 preserves the corrected rc.2 semantic diagnostic IDs and machine-rejects blank explanations and multiline summaries. Original rc.1 contradictions and actual rc.2 repair/integration evidence remain historical. This plan defines required checks; the exact released `qualification.json` establishes actual acceptance for its source and assets.
+Compare canonical records against APS `2.0.0-dev.1` at `2587931f761f08049f43dbc004faf7b747d1976d` with the separate bindings in [canonical deference](../CANONICAL-DEFERENCE.md). Use the 2.0 schemas and corpus together. Support exports retain schema 1.0. Preserve earlier failure reports and correction evidence separately. These requirements describe release gates. Physical and release qualification remain outstanding.
 
 ## Envelope Fields
 

@@ -1,7 +1,9 @@
 {
-  "all_codewords_preserve_b8": true,
+  "all_codewords_preserve_b7": true,
+  "all_codewords_preserve_b8": false,
   "code_dimension": 4,
   "codeword_count": 16,
+  "codewords_flipping_b8": 8,
   "expected_transformation_count": 8192,
   "members_per_orbit": [
     16

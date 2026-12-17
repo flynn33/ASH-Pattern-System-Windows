@@ -37,6 +37,7 @@ TEST_CASE(realm_encoder_returns_canonical_identity) {
     ASSERT_EQ(result.identity.realm_index, static_cast<std::uint16_t>(1));
     ASSERT_EQ(result.identity.realm_id, std::string{"APS-REALM-001"});
     ASSERT_EQ(result.identity.orbit_id, std::string{"APS-ORBIT-01"});
+    ASSERT_EQ(result.identity.b7, false);
     ASSERT_EQ(result.identity.b8, true);
     ASSERT_TRUE(result.diagnostic != nullptr);
     ASSERT_EQ(result.diagnostic->disposition, Disposition::RESOLVED);
@@ -50,10 +51,12 @@ TEST_CASE(realm_encoder_matches_canonical_orbit_partition_for_all_512_states) {
               std::string{"APS-ORBIT-00"});
     ASSERT_EQ(encoder.encode_realm_identity(from_int(1)).identity.orbit_id,
               std::string{"APS-ORBIT-01"});
-    ASSERT_EQ(encoder.encode_realm_identity(from_int(30)).identity.orbit_id,
+    ASSERT_EQ(encoder.encode_realm_identity(from_int(29)).identity.orbit_id,
               std::string{"APS-ORBIT-00"});
+    ASSERT_EQ(encoder.encode_realm_identity(from_int(30)).identity.orbit_id,
+              std::string{"APS-ORBIT-03"});
     ASSERT_EQ(encoder.encode_realm_identity(from_int(31)).identity.orbit_id,
-              std::string{"APS-ORBIT-01"});
+              std::string{"APS-ORBIT-02"});
     ASSERT_EQ(encoder.encode_realm_identity(from_int(32)).identity.orbit_id,
               std::string{"APS-ORBIT-16"});
     ASSERT_EQ(encoder.encode_realm_identity(from_int(47)).identity.orbit_id,
@@ -364,7 +367,7 @@ void assert_plan_blocked(const GenerationRequest& request, const GenerationPlann
 TEST_CASE(generation_request_applies_full_state_transitions_and_complete_topology) {
     const auto result = GenerationPlanner{}.generate_plan(measured_plan_request(), measured_plan_inputs());
     const auto& plan = result.plan;
-    // CW-01=30, CW-02=102: 1 XOR 30 XOR 102 = 121.
+    // CW-01=29, CW-02=101. 1 XOR 29 XOR 101 = 121.
     ASSERT_EQ(to_int(plan.normalized_state), static_cast<std::uint16_t>(1));
     ASSERT_EQ(to_int(plan.transformed_state), static_cast<std::uint16_t>(121));
     ASSERT_EQ(plan.source_realm.realm_id, std::string{"APS-REALM-001"});
@@ -386,7 +389,8 @@ TEST_CASE(generation_request_applies_full_state_transitions_and_complete_topolog
     }
     ASSERT_EQ(plan.artifacts[0].name, std::string{"example:canonical-state-summary:APS-REALM-121"});
     ASSERT_EQ(plan.artifacts[0].artifact_id, std::string{"example/state-summary"});
-    ASSERT_EQ(plan.metadata.at("identity_format"), std::string{"aps-windows-plan-2"});
+    ASSERT_EQ(plan.metadata.at("identity_format"), std::string{"aps-windows-plan-3"});
+    ASSERT_EQ(plan.metadata.at("codeword_registry_version"), std::string{"aps-canonical-codewords-2.0"});
     ASSERT_EQ(plan.axiom_diagnostic.overall_status, AxiomResultStatus::PASS);
     ASSERT_TRUE(plan.warnings.empty());
     ASSERT_EQ(result.diagnostic->disposition, Disposition::RESOLVED);
@@ -478,17 +482,19 @@ TEST_CASE(generation_plan_rejects_unknown_registry_references_and_invalid_inputs
     }
 }
 
-TEST_CASE(generation_plan_transition_involution_preserves_ninth_coordinate) {
+TEST_CASE(generation_plan_transition_involution_preserves_eighth_and_toggles_ninth_coordinate) {
     auto request = measured_plan_request();
     request.seed_state = from_int(511);
     request.transition_sequence = {"APS-TRANSITION-CW-15", "APS-TRANSITION-CW-15"};
     const auto plan = GenerationPlanner{}.generate_plan(request).plan;
     ASSERT_EQ(to_int(plan.transformed_state), static_cast<std::uint16_t>(511));
+    ASSERT_TRUE(plan.destination_realm.b7);
     ASSERT_TRUE(plan.destination_realm.b8);
     request.transition_sequence.pop_back();
     const auto once = GenerationPlanner{}.generate_plan(request).plan;
-    ASSERT_EQ(to_int(once.transformed_state), static_cast<std::uint16_t>(1));
-    ASSERT_TRUE(once.destination_realm.b8);
+    ASSERT_EQ(to_int(once.transformed_state), static_cast<std::uint16_t>(2));
+    ASSERT_TRUE(once.destination_realm.b7);
+    ASSERT_FALSE(once.destination_realm.b8);
 }
 
 TEST_CASE(generation_plan_supports_declared_depth_and_target_class_limits) {
@@ -593,6 +599,7 @@ TEST_CASE(artifact_emitter_rejects_tampering_in_every_plan_section_before_output
         [](auto& p) { p.normalized_state = from_int(2); },
         [](auto& p) { p.transformed_state = from_int(2); },
         [](auto& p) { p.source_realm.orbit_id = "changed"; },
+        [](auto& p) { p.destination_realm.b7 = !p.destination_realm.b7; },
         [](auto& p) { p.destination_realm.b8 = !p.destination_realm.b8; },
         [](auto& p) { p.topology_nodes[4].parent_index = 2; },
         [](auto& p) { p.leaf_indices.pop_back(); },
@@ -623,6 +630,8 @@ TEST_CASE(artifact_emitter_rejects_rehashed_incomplete_or_inconsistent_plans) {
         [](auto& p) { p.axiom_diagnostic.a1_relational_existence = AxiomResultStatus::FAIL; },
         [](auto& p) { p.artifacts.pop_back(); p.artifact_descriptions.pop_back(); },
         [](auto& p) { p.metadata.clear(); },
+        [](auto& p) { p.metadata["codeword_registry_version"] = "aps-canonical-codewords-1.0"; },
+        [](auto& p) { p.destination_realm.b7 = !p.destination_realm.b7; },
         [](auto& p) { p.destination_realm.realm_id = "APS-REALM-000"; },
         [](auto& p) { p.warnings.push_back("invented warning"); }}) {
         auto plan = GenerationPlanner{}.generate_plan(measured_plan_request(), measured_plan_inputs()).plan;

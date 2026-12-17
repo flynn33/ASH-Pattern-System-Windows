@@ -144,7 +144,7 @@ def projection_check(value, name, schemas):
 def verify(args):
     integrity = validate_cache(args.authority_cache)
     version = (Path(__file__).resolve().parents[2] / "VERSION").read_text(encoding="utf-8-sig").strip()
-    schema_paths = {name: args.authority_cache / "schemas/1.0" / (name + ".schema.json")
+    schema_paths = {name: args.authority_cache / "schemas/2.0" / (name + ".schema.json")
                     for name in ("diagnostic-envelope", "containment-record", "safe-halt-record")}
     schemas = {name: json.loads(path.read_text(encoding="utf-8")) for name, path in schema_paths.items()}
     findings = []
@@ -164,7 +164,7 @@ def verify(args):
                 value = json.loads(match[2])
                 if name in ("retained-chain", "diagnostic-chain"):
                     for record in value:
-                        schema_check({"schema_version": "1.0", "product_version": "validation", "id": record["diagnostic_id"], "data": record}, schemas["diagnostic-envelope"])
+                        schema_check({"schema_version": "2.0", "product_version": "validation", "id": record["diagnostic_id"], "data": record}, schemas["diagnostic-envelope"])
                     chain_check(value)
                 else:
                     require(value["product_version"] == version, "Export does not identify actual SDK build version")
